@@ -1,0 +1,54 @@
+200 drafts of 257 picks, no crashes.
+
+Rank  Prospect                      Pos   Earliest  Median  Latest
+   1  Jeremiah Smith                WR           1       1       4 
+   2  Leonard Moore                 CB           1       2       5 
+   3  Colin Simmons                 EDGE         2       3       5 
+   4  Dylan Stewart                 EDGE         2       5       6 
+   5  Charlie Becker                WR           4       6       8 
+   6  Drew Mestemaker               QB           1       4       8 
+   7  Jordan Seaton                 OT           5       7      11 
+   8  Chris Cole                    LB           7      11      13 
+   9  Ashton Hampton                CB           5       9      15 
+  10  Ellis Robinson IV             CB           5      10      15 
+  11  Austin Simmons                QB           4      16      21 
+  12  CJ Carr                       QB           6      16      21 
+  13  Will Echoles                  DT           8      12      19 
+  14  Xavier Gilliam                DT           8      14      20 
+  15  Zereoue Williams              OT          10      13      19 
+  16  Jadan Baugh                   RB          11      23      27 
+  17  Trevor Lauck                  OT          11      17      23 
+  18  Boubacar Traore               EDGE         8      15      22 
+  19  Greg Johnson                  OG          12      24      29 
+  20  Trey'Dez Green                TE          15      26      32 
+  21  Jackson Harris                WR          13      19      29 
+  22  Nick Marsh                    WR          14      20      31 
+  23  Lance Heard                   OT          11      23      31 
+  24  Kelley Jones                  CB          13      20      30 
+  25  Reed Harris                   WR          13      24      34 
+  26  Kyngstonn Viliamu-Asa         LB          18      30      41 
+  27  Trinidad Chambliss            QB          21      33      39 
+  28  AJ Holmes Jr.                 DT          14      30      38 
+  29  Yhonzae Pierre                EDGE        14      23      31 
+  30  KJ Bolden                     S           25      30      44 
+  31  Ty Benefield                  S           23      34      46 
+  32  Jelani McDonald               S           25      35      50 
+
+Quarterbacks in round 1: 3 to 4, median 3
+Unusual reaches in round 1: 0 []
+Unusual falls from the top 32: 0 []
+
+Most common top five picks:
+  1 MIA Jeremiah Smith WR: 56%
+  1 MIA Leonard Moore CB: 41%
+  2 TEN Jeremiah Smith WR: 42%
+  2 TEN Leonard Moore CB: 37%
+  2 TEN Colin Simmons EDGE: 20%
+  3 LAC Colin Simmons EDGE: 61%
+  3 LAC Dylan Stewart EDGE: 25%
+  3 LAC Leonard Moore CB: 13%
+  4 NYJ Drew Mestemaker QB: 64%
+  4 NYJ Dylan Stewart EDGE: 18%
+  4 NYJ Colin Simmons EDGE: 13%
+  5 PHI Dylan Stewart EDGE: 55%
+  5 PHI Charlie Becker WR: 21%

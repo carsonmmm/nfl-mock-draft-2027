@@ -1,0 +1,5774 @@
+{
+ "schemaVersion": 1,
+ "lastUpdated": "2026-12-29",
+ "sources": [
+  {
+   "name": "Wikipedia: 2027 NFL draft",
+   "url": "https://en.wikipedia.org/wiki/2027_NFL_draft",
+   "used": "Trade history and conditions"
+  },
+  {
+   "name": "Wikipedia: 2028 NFL draft",
+   "url": "https://en.wikipedia.org/wiki/2028_NFL_draft",
+   "used": "Trade history and conditions"
+  },
+  {
+   "name": "Pro Football Network: draft order page",
+   "url": "https://www.profootballnetwork.com/nfl-draft-hq/draft-order",
+   "used": "Seven-round 2027 ownership and 2028 ownership grid"
+  },
+  {
+   "name": "Over The Cap: draft page",
+   "url": "https://overthecap.com/draft",
+   "used": "Second 2027 ownership check and projected compensatory picks"
+  },
+  {
+   "name": "nflverse trades.csv",
+   "url": "https://github.com/nflverse/nfldata",
+   "used": "Trade dates"
+  }
+ ],
+ "picks": [
+  {
+   "id": "2027-1-ARI",
+   "season": 2027,
+   "round": 1,
+   "original": "ARI",
+   "owner": "ARI",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-1-ATL",
+   "season": 2027,
+   "round": 1,
+   "original": "ATL",
+   "owner": "ATL",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-1-BAL",
+   "season": 2027,
+   "round": 1,
+   "original": "BAL",
+   "owner": "BAL",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-1-BUF",
+   "season": 2027,
+   "round": 1,
+   "original": "BUF",
+   "owner": "BUF",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-1-CAR",
+   "season": 2027,
+   "round": 1,
+   "original": "CAR",
+   "owner": "CAR",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-1-CHI",
+   "season": 2027,
+   "round": 1,
+   "original": "CHI",
+   "owner": "TEN",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "CHI",
+     "to": "TEN",
+     "date": "2026-10-29",
+     "detail": "Jeffery Simmons trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-1-CIN",
+   "season": 2027,
+   "round": 1,
+   "original": "CIN",
+   "owner": "CIN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-1-CLE",
+   "season": 2027,
+   "round": 1,
+   "original": "CLE",
+   "owner": "CLE",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-1-DAL",
+   "season": 2027,
+   "round": 1,
+   "original": "DAL",
+   "owner": "DAL",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-1-DEN",
+   "season": 2027,
+   "round": 1,
+   "original": "DEN",
+   "owner": "DEN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-1-DET",
+   "season": 2027,
+   "round": 1,
+   "original": "DET",
+   "owner": "DET",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-1-GB",
+   "season": 2027,
+   "round": 1,
+   "original": "GB",
+   "owner": "DAL",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "GB",
+     "to": "DAL",
+     "date": "2025-08-28",
+     "detail": "Micah Parsons trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-1-HOU",
+   "season": 2027,
+   "round": 1,
+   "original": "HOU",
+   "owner": "HOU",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-1-IND",
+   "season": 2027,
+   "round": 1,
+   "original": "IND",
+   "owner": "NYJ",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "IND",
+     "to": "NYJ",
+     "date": "2025-11-04",
+     "detail": "Sauce Gardner trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-1-JAX",
+   "season": 2027,
+   "round": 1,
+   "original": "JAX",
+   "owner": "PHI",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "JAX",
+     "to": "PHI",
+     "date": "2026-11-09",
+     "detail": "Jordan Davis trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-1-KC",
+   "season": 2027,
+   "round": 1,
+   "original": "KC",
+   "owner": "KC",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-1-LAC",
+   "season": 2027,
+   "round": 1,
+   "original": "LAC",
+   "owner": "LAC",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-1-LAR",
+   "season": 2027,
+   "round": 1,
+   "original": "LAR",
+   "owner": "CLE",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "LAR",
+     "to": "CLE",
+     "date": "2026-06-01",
+     "detail": "Myles Garrett trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-1-LV",
+   "season": 2027,
+   "round": 1,
+   "original": "LV",
+   "owner": "LV",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-1-MIA",
+   "season": 2027,
+   "round": 1,
+   "original": "MIA",
+   "owner": "MIA",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-1-MIN",
+   "season": 2027,
+   "round": 1,
+   "original": "MIN",
+   "owner": "MIN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-1-NE",
+   "season": 2027,
+   "round": 1,
+   "original": "NE",
+   "owner": "NE",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-1-NO",
+   "season": 2027,
+   "round": 1,
+   "original": "NO",
+   "owner": "NO",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-1-NYG",
+   "season": 2027,
+   "round": 1,
+   "original": "NYG",
+   "owner": "NYG",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-1-NYJ",
+   "season": 2027,
+   "round": 1,
+   "original": "NYJ",
+   "owner": "NYJ",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-1-PHI",
+   "season": 2027,
+   "round": 1,
+   "original": "PHI",
+   "owner": "PHI",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-1-PIT",
+   "season": 2027,
+   "round": 1,
+   "original": "PIT",
+   "owner": "PIT",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-1-SEA",
+   "season": 2027,
+   "round": 1,
+   "original": "SEA",
+   "owner": "SEA",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-1-SF",
+   "season": 2027,
+   "round": 1,
+   "original": "SF",
+   "owner": "SF",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-1-TB",
+   "season": 2027,
+   "round": 1,
+   "original": "TB",
+   "owner": "TB",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-1-TEN",
+   "season": 2027,
+   "round": 1,
+   "original": "TEN",
+   "owner": "TEN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-1-WAS",
+   "season": 2027,
+   "round": 1,
+   "original": "WAS",
+   "owner": "WAS",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-2-ARI",
+   "season": 2027,
+   "round": 2,
+   "original": "ARI",
+   "owner": "ARI",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-2-ATL",
+   "season": 2027,
+   "round": 2,
+   "original": "ATL",
+   "owner": "ATL",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-2-BAL",
+   "season": 2027,
+   "round": 2,
+   "original": "BAL",
+   "owner": "BAL",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-2-BUF",
+   "season": 2027,
+   "round": 2,
+   "original": "BUF",
+   "owner": "TEN",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "BUF",
+     "to": "TEN",
+     "date": "2026-11-10",
+     "detail": "Amani Hooker trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-2-CAR",
+   "season": 2027,
+   "round": 2,
+   "original": "CAR",
+   "owner": "CAR",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-2-CHI",
+   "season": 2027,
+   "round": 2,
+   "original": "CHI",
+   "owner": "CHI",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-2-CIN",
+   "season": 2027,
+   "round": 2,
+   "original": "CIN",
+   "owner": "CIN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-2-CLE",
+   "season": 2027,
+   "round": 2,
+   "original": "CLE",
+   "owner": "CLE",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-2-DAL",
+   "season": 2027,
+   "round": 2,
+   "original": "DAL",
+   "owner": "DAL",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-2-DEN",
+   "season": 2027,
+   "round": 2,
+   "original": "DEN",
+   "owner": "DEN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-2-DET",
+   "season": 2027,
+   "round": 2,
+   "original": "DET",
+   "owner": "DET",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-2-GB",
+   "season": 2027,
+   "round": 2,
+   "original": "GB",
+   "owner": "GB",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-2-HOU",
+   "season": 2027,
+   "round": 2,
+   "original": "HOU",
+   "owner": "ARI",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "HOU",
+     "to": "ARI",
+     "date": "2026-10-12",
+     "detail": "Marvin Harrison Jr. trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-2-IND",
+   "season": 2027,
+   "round": 2,
+   "original": "IND",
+   "owner": "IND",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-2-JAX",
+   "season": 2027,
+   "round": 2,
+   "original": "JAX",
+   "owner": "ATL",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "JAX",
+     "to": "ATL",
+     "date": "2026-11-09",
+     "detail": "Jessie Bates trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-2-KC",
+   "season": 2027,
+   "round": 2,
+   "original": "KC",
+   "owner": "KC",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-2-LAC",
+   "season": 2027,
+   "round": 2,
+   "original": "LAC",
+   "owner": "LAC",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-2-LAR",
+   "season": 2027,
+   "round": 2,
+   "original": "LAR",
+   "owner": "LAR",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-2-LV",
+   "season": 2027,
+   "round": 2,
+   "original": "LV",
+   "owner": "LV",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-2-MIA",
+   "season": 2027,
+   "round": 2,
+   "original": "MIA",
+   "owner": "MIA",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-2-MIN",
+   "season": 2027,
+   "round": 2,
+   "original": "MIN",
+   "owner": "MIN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-2-NE",
+   "season": 2027,
+   "round": 2,
+   "original": "NE",
+   "owner": "NE",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-2-NO",
+   "season": 2027,
+   "round": 2,
+   "original": "NO",
+   "owner": "NO",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-2-NYG",
+   "season": 2027,
+   "round": 2,
+   "original": "NYG",
+   "owner": "NYG",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-2-NYJ",
+   "season": 2027,
+   "round": 2,
+   "original": "NYJ",
+   "owner": "NYJ",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-2-PHI",
+   "season": 2027,
+   "round": 2,
+   "original": "PHI",
+   "owner": "PHI",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-2-PIT",
+   "season": 2027,
+   "round": 2,
+   "original": "PIT",
+   "owner": "PIT",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-2-SEA",
+   "season": 2027,
+   "round": 2,
+   "original": "SEA",
+   "owner": "SEA",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-2-SF",
+   "season": 2027,
+   "round": 2,
+   "original": "SF",
+   "owner": "SF",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-2-TB",
+   "season": 2027,
+   "round": 2,
+   "original": "TB",
+   "owner": "TB",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-2-TEN",
+   "season": 2027,
+   "round": 2,
+   "original": "TEN",
+   "owner": "TEN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-2-WAS",
+   "season": 2027,
+   "round": 2,
+   "original": "WAS",
+   "owner": "WAS",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-3-ARI",
+   "season": 2027,
+   "round": 3,
+   "original": "ARI",
+   "owner": "ARI",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-3-ATL",
+   "season": 2027,
+   "round": 3,
+   "original": "ATL",
+   "owner": "ATL",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-3-BAL",
+   "season": 2027,
+   "round": 3,
+   "original": "BAL",
+   "owner": "BAL",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-3-BUF",
+   "season": 2027,
+   "round": 3,
+   "original": "BUF",
+   "owner": "BUF",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-3-CAR",
+   "season": 2027,
+   "round": 3,
+   "original": "CAR",
+   "owner": "CAR",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-3-CHI",
+   "season": 2027,
+   "round": 3,
+   "original": "CHI",
+   "owner": "CHI",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-3-CIN",
+   "season": 2027,
+   "round": 3,
+   "original": "CIN",
+   "owner": "CIN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-3-CLE",
+   "season": 2027,
+   "round": 3,
+   "original": "CLE",
+   "owner": "CLE",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-3-DAL",
+   "season": 2027,
+   "round": 3,
+   "original": "DAL",
+   "owner": "PIT",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "DAL",
+     "to": "PIT",
+     "date": "2026-08-29",
+     "detail": "Broderick Jones trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-3-DEN",
+   "season": 2027,
+   "round": 3,
+   "original": "DEN",
+   "owner": "DEN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-3-DET",
+   "season": 2027,
+   "round": 3,
+   "original": "DET",
+   "owner": "DET",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-3-GB",
+   "season": 2027,
+   "round": 3,
+   "original": "GB",
+   "owner": "GB",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-3-HOU",
+   "season": 2027,
+   "round": 3,
+   "original": "HOU",
+   "owner": "HOU",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-3-IND",
+   "season": 2027,
+   "round": 3,
+   "original": "IND",
+   "owner": "IND",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-3-JAX",
+   "season": 2027,
+   "round": 3,
+   "original": "JAX",
+   "owner": "JAX",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-3-KC",
+   "season": 2027,
+   "round": 3,
+   "original": "KC",
+   "owner": "KC",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-3-LAC",
+   "season": 2027,
+   "round": 3,
+   "original": "LAC",
+   "owner": "LAC",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-3-LAR",
+   "season": 2027,
+   "round": 3,
+   "original": "LAR",
+   "owner": "KC",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "LAR",
+     "to": "KC",
+     "date": "2026-03-11",
+     "detail": "Trent McDuffie trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-3-LV",
+   "season": 2027,
+   "round": 3,
+   "original": "LV",
+   "owner": "LV",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-3-MIA",
+   "season": 2027,
+   "round": 3,
+   "original": "MIA",
+   "owner": "MIA",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-3-MIN",
+   "season": 2027,
+   "round": 3,
+   "original": "MIN",
+   "owner": "LV",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "MIN",
+     "to": "LV",
+     "date": "2026-11-10",
+     "detail": "Kirk Cousins trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-3-NE",
+   "season": 2027,
+   "round": 3,
+   "original": "NE",
+   "owner": "NE",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-3-NO",
+   "season": 2027,
+   "round": 3,
+   "original": "NO",
+   "owner": "NO",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-3-NYG",
+   "season": 2027,
+   "round": 3,
+   "original": "NYG",
+   "owner": "NYG",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-3-NYJ",
+   "season": 2027,
+   "round": 3,
+   "original": "NYJ",
+   "owner": "NYJ",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-3-PHI",
+   "season": 2027,
+   "round": 3,
+   "original": "PHI",
+   "owner": "MIN",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "PHI",
+     "to": "MIN",
+     "date": "2026-04-25",
+     "detail": "Jonathan Greenard trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-3-PIT",
+   "season": 2027,
+   "round": 3,
+   "original": "PIT",
+   "owner": "PIT",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-3-SEA",
+   "season": 2027,
+   "round": 3,
+   "original": "SEA",
+   "owner": "IND",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "SEA",
+     "to": "IND",
+     "date": "2026-10-27",
+     "detail": "Quenton Nelson trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-3-SF",
+   "season": 2027,
+   "round": 3,
+   "original": "SF",
+   "owner": "SF",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-3-TB",
+   "season": 2027,
+   "round": 3,
+   "original": "TB",
+   "owner": "TB",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-3-TEN",
+   "season": 2027,
+   "round": 3,
+   "original": "TEN",
+   "owner": "TEN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-3-WAS",
+   "season": 2027,
+   "round": 3,
+   "original": "WAS",
+   "owner": "WAS",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-4-ARI",
+   "season": 2027,
+   "round": 4,
+   "original": "ARI",
+   "owner": "ARI",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-4-ATL",
+   "season": 2027,
+   "round": 4,
+   "original": "ATL",
+   "owner": "ATL",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-4-BAL",
+   "season": 2027,
+   "round": 4,
+   "original": "BAL",
+   "owner": "ARI",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "BAL",
+     "to": "ARI",
+     "date": "2026-11-06",
+     "detail": "Jacoby Brissett trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-4-BUF",
+   "season": 2027,
+   "round": 4,
+   "original": "BUF",
+   "owner": "BUF",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-4-CAR",
+   "season": 2027,
+   "round": 4,
+   "original": "CAR",
+   "owner": "CAR",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-4-CHI",
+   "season": 2027,
+   "round": 4,
+   "original": "CHI",
+   "owner": "TEN",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "CHI",
+     "to": "TEN",
+     "date": "2026-10-29",
+     "detail": "Jeffery Simmons trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": "Over The Cap still lists Chicago. Wikipedia and Pro Football Network both list Tennessee."
+  },
+  {
+   "id": "2027-4-CIN",
+   "season": 2027,
+   "round": 4,
+   "original": "CIN",
+   "owner": "CIN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-4-CLE",
+   "season": 2027,
+   "round": 4,
+   "original": "CLE",
+   "owner": "CLE",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-4-DAL",
+   "season": 2027,
+   "round": 4,
+   "original": "DAL",
+   "owner": "GB",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "DAL",
+     "to": "GB",
+     "date": "2026-03-11",
+     "detail": "Rashan Gary trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-4-DEN",
+   "season": 2027,
+   "round": 4,
+   "original": "DEN",
+   "owner": "DEN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-4-DET",
+   "season": 2027,
+   "round": 4,
+   "original": "DET",
+   "owner": "DET",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-4-GB",
+   "season": 2027,
+   "round": 4,
+   "original": "GB",
+   "owner": "GB",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-4-HOU",
+   "season": 2027,
+   "round": 4,
+   "original": "HOU",
+   "owner": "HOU",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-4-IND",
+   "season": 2027,
+   "round": 4,
+   "original": "IND",
+   "owner": "IND",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-4-JAX",
+   "season": 2027,
+   "round": 4,
+   "original": "JAX",
+   "owner": "JAX",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-4-KC",
+   "season": 2027,
+   "round": 4,
+   "original": "KC",
+   "owner": "IND",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "KC",
+     "to": "IND",
+     "date": "2026-11-10",
+     "detail": "Josh Downs trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-4-LAC",
+   "season": 2027,
+   "round": 4,
+   "original": "LAC",
+   "owner": "LAC",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-4-LAR",
+   "season": 2027,
+   "round": 4,
+   "original": "LAR",
+   "owner": "LAR",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-4-LV",
+   "season": 2027,
+   "round": 4,
+   "original": "LV",
+   "owner": "LV",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-4-MIA",
+   "season": 2027,
+   "round": 4,
+   "original": "MIA",
+   "owner": "MIA",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-4-MIN",
+   "season": 2027,
+   "round": 4,
+   "original": "MIN",
+   "owner": "CAR",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "MIN",
+     "to": "CAR",
+     "date": "2025-08-27",
+     "detail": "Adam Thielen trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-4-NE",
+   "season": 2027,
+   "round": 4,
+   "original": "NE",
+   "owner": "NE",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-4-NO",
+   "season": 2027,
+   "round": 4,
+   "original": "NO",
+   "owner": "NO",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-4-NYG",
+   "season": 2027,
+   "round": 4,
+   "original": "NYG",
+   "owner": "CLE",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "NYG",
+     "to": "CLE",
+     "date": "2026-04-24",
+     "detail": "2026 draft-day pick trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-4-NYJ",
+   "season": 2027,
+   "round": 4,
+   "original": "NYJ",
+   "owner": "NYJ",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-4-PHI",
+   "season": 2027,
+   "round": 4,
+   "original": "PHI",
+   "owner": "PHI",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-4-PIT",
+   "season": 2027,
+   "round": 4,
+   "original": "PIT",
+   "owner": "DAL",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "PIT",
+     "to": "DAL",
+     "date": "2026-08-29",
+     "detail": "Broderick Jones trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-4-SEA",
+   "season": 2027,
+   "round": 4,
+   "original": "SEA",
+   "owner": "CLE",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "SEA",
+     "to": "CLE",
+     "date": "2026-04-25",
+     "detail": "2026 draft-day pick trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-4-SF",
+   "season": 2027,
+   "round": 4,
+   "original": "SF",
+   "owner": "IND",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "SF",
+     "to": "IND",
+     "date": "2026-10-27",
+     "detail": "DeForest Buckner trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-4-TB",
+   "season": 2027,
+   "round": 4,
+   "original": "TB",
+   "owner": "TB",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-4-TEN",
+   "season": 2027,
+   "round": 4,
+   "original": "TEN",
+   "owner": "TEN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-4-WAS",
+   "season": 2027,
+   "round": 4,
+   "original": "WAS",
+   "owner": "WAS",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-5-ARI",
+   "season": 2027,
+   "round": 5,
+   "original": "ARI",
+   "owner": "BAL",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "ARI",
+     "to": "BAL",
+     "date": "2026-11-06",
+     "detail": "Jacoby Brissett trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-5-ATL",
+   "season": 2027,
+   "round": 5,
+   "original": "ATL",
+   "owner": "CHI",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "ATL",
+     "to": "CHI",
+     "date": "2026-08-30",
+     "detail": "Gervon Dexter trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-5-BAL",
+   "season": 2027,
+   "round": 5,
+   "original": "BAL",
+   "owner": "PHI",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "BAL",
+     "to": "PHI",
+     "date": "2026-10-07",
+     "detail": "Cam Jurgens trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-5-BUF",
+   "season": 2027,
+   "round": 5,
+   "original": "BUF",
+   "owner": "BUF",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-5-CAR",
+   "season": 2027,
+   "round": 5,
+   "original": "CAR",
+   "owner": "MIN",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "CAR",
+     "to": "MIN",
+     "date": "2025-08-27",
+     "detail": "Adam Thielen trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-5-CHI",
+   "season": 2027,
+   "round": 5,
+   "original": "CHI",
+   "owner": "NE",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "CHI",
+     "to": "NE",
+     "date": "2026-03-11",
+     "detail": "Garrett Bradbury trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-5-CIN",
+   "season": 2027,
+   "round": 5,
+   "original": "CIN",
+   "owner": "CIN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-5-CLE",
+   "season": 2027,
+   "round": 5,
+   "original": "CLE",
+   "owner": "CLE",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-5-DAL",
+   "season": 2027,
+   "round": 5,
+   "original": "DAL",
+   "owner": "PIT",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "DAL",
+     "to": "PIT",
+     "date": "2025-05-07",
+     "detail": "George Pickens trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-5-DEN",
+   "season": 2027,
+   "round": 5,
+   "original": "DEN",
+   "owner": "DEN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-5-DET",
+   "season": 2027,
+   "round": 5,
+   "original": "DET",
+   "owner": "DET",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-5-GB",
+   "season": 2027,
+   "round": 5,
+   "original": "GB",
+   "owner": "GB",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-5-HOU",
+   "season": 2027,
+   "round": 5,
+   "original": "HOU",
+   "owner": "CLE",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "HOU",
+     "to": "CLE",
+     "date": "2025-04-24",
+     "detail": "2025 draft-day pick trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-5-IND",
+   "season": 2027,
+   "round": 5,
+   "original": "IND",
+   "owner": "IND",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-5-JAX",
+   "season": 2027,
+   "round": 5,
+   "original": "JAX",
+   "owner": "JAX",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-5-KC",
+   "season": 2027,
+   "round": 5,
+   "original": "KC",
+   "owner": "IND",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "KC",
+     "to": "IND",
+     "date": "2026-11-10",
+     "detail": "Josh Downs trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-5-LAC",
+   "season": 2027,
+   "round": 5,
+   "original": "LAC",
+   "owner": "LAC",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-5-LAR",
+   "season": 2027,
+   "round": 5,
+   "original": "LAR",
+   "owner": "LAR",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-5-LV",
+   "season": 2027,
+   "round": 5,
+   "original": "LV",
+   "owner": "LV",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-5-MIA",
+   "season": 2027,
+   "round": 5,
+   "original": "MIA",
+   "owner": "MIA",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-5-MIN",
+   "season": 2027,
+   "round": 5,
+   "original": "MIN",
+   "owner": "MIN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-5-NE",
+   "season": 2027,
+   "round": 5,
+   "original": "NE",
+   "owner": "PHI",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "NE",
+     "to": "PHI",
+     "date": "2026-06-01",
+     "detail": "A.J. Brown trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-5-NO",
+   "season": 2027,
+   "round": 5,
+   "original": "NO",
+   "owner": "NO",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-5-NYG",
+   "season": 2027,
+   "round": 5,
+   "original": "NYG",
+   "owner": "MIN",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "NYG",
+     "to": "MIN",
+     "date": "2026-09-28",
+     "detail": "J.J. McCarthy trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-5-NYJ",
+   "season": 2027,
+   "round": 5,
+   "original": "NYJ",
+   "owner": "NYJ",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-5-PHI",
+   "season": 2027,
+   "round": 5,
+   "original": "PHI",
+   "owner": "PHI",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-5-PIT",
+   "season": 2027,
+   "round": 5,
+   "original": "PIT",
+   "owner": "MIA",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "PIT",
+     "to": "MIA",
+     "date": "2025-06-30",
+     "detail": "Minkah Fitzpatrick and Jalen Ramsey trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-5-SEA",
+   "season": 2027,
+   "round": 5,
+   "original": "SEA",
+   "owner": "SEA",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-5-SF",
+   "season": 2027,
+   "round": 5,
+   "original": "SF",
+   "owner": "SF",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-5-TB",
+   "season": 2027,
+   "round": 5,
+   "original": "TB",
+   "owner": "TB",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-5-TEN",
+   "season": 2027,
+   "round": 5,
+   "original": "TEN",
+   "owner": "BUF",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "TEN",
+     "to": "BUF",
+     "date": "2026-11-10",
+     "detail": "Amani Hooker trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-5-WAS",
+   "season": 2027,
+   "round": 5,
+   "original": "WAS",
+   "owner": "WAS",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-6-ARI",
+   "season": 2027,
+   "round": 6,
+   "original": "ARI",
+   "owner": "HOU",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "ARI",
+     "to": "HOU",
+     "date": "2026-10-12",
+     "detail": "Marvin Harrison Jr. trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-6-ATL",
+   "season": 2027,
+   "round": 6,
+   "original": "ATL",
+   "owner": "KC",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "ATL",
+     "to": "KC",
+     "date": "2026-06-16",
+     "detail": "Wanya Morris trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-6-BAL",
+   "season": 2027,
+   "round": 6,
+   "original": "BAL",
+   "owner": "IND",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "BAL",
+     "to": "SF",
+     "date": "2026-04-25",
+     "detail": "2026 draft-day pick trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    },
+    {
+     "from": "SF",
+     "to": "IND",
+     "date": "2026-11-10",
+     "detail": "Keenan Allen trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-6-BUF",
+   "season": 2027,
+   "round": 6,
+   "original": "BUF",
+   "owner": "BUF",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-6-CAR",
+   "season": 2027,
+   "round": 6,
+   "original": "CAR",
+   "owner": "CAR",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-6-CHI",
+   "season": 2027,
+   "round": 6,
+   "original": "CHI",
+   "owner": "CHI",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-6-CIN",
+   "season": 2027,
+   "round": 6,
+   "original": "CIN",
+   "owner": "CIN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-6-CLE",
+   "season": 2027,
+   "round": 6,
+   "original": "CLE",
+   "owner": "HOU",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "CLE",
+     "to": "HOU",
+     "date": "2025-09-29",
+     "detail": "Cam Robinson trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-6-DAL",
+   "season": 2027,
+   "round": 6,
+   "original": "DAL",
+   "owner": "PIT",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "DAL",
+     "to": "PIT",
+     "date": "2026-08-29",
+     "detail": "Broderick Jones trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": "Dallas sent Pittsburgh two sixth-round picks (Aug. 29 and a conditional one on Sept. 30, 2026). Which trade carried which pick is an assumption; the owner is not in doubt."
+  },
+  {
+   "id": "2027-6-DEN",
+   "season": 2027,
+   "round": 6,
+   "original": "DEN",
+   "owner": "DEN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-6-DET",
+   "season": 2027,
+   "round": 6,
+   "original": "DET",
+   "owner": "DET",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-6-GB",
+   "season": 2027,
+   "round": 6,
+   "original": "GB",
+   "owner": "GB",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "GB",
+     "to": "PHI",
+     "date": "2025-08-24",
+     "detail": "Darian Kinnard trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    },
+    {
+     "from": "PHI",
+     "to": "GB",
+     "date": "2026-04-10",
+     "detail": "Dontayvion Wicks trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-6-HOU",
+   "season": 2027,
+   "round": 6,
+   "original": "HOU",
+   "owner": "NE",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "HOU",
+     "to": "NE",
+     "date": "2026-04-07",
+     "detail": "Pick trade",
+     "source": "nflverse trades.csv"
+    }
+   ],
+   "note": "Wikipedia dates this swap Aug. 30, 2026 (Marte Mapu trade); nflverse dates it April 7, 2026. The owner is the same either way."
+  },
+  {
+   "id": "2027-6-IND",
+   "season": 2027,
+   "round": 6,
+   "original": "IND",
+   "owner": "BUF",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "IND",
+     "to": "BUF",
+     "date": "2026-08-30",
+     "detail": "Sedrick Van Pran-Granger trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-6-JAX",
+   "season": 2027,
+   "round": 6,
+   "original": "JAX",
+   "owner": "NYG",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "JAX",
+     "to": "NYG",
+     "date": "2026-08-19",
+     "detail": "Daniel Faalele trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-6-KC",
+   "season": 2027,
+   "round": 6,
+   "original": "KC",
+   "owner": "LV",
+   "status": "review",
+   "history": [
+    {
+     "from": "KC",
+     "to": "LV",
+     "date": null,
+     "detail": "Trade details not available",
+     "source": "Pro Football Network and Over The Cap"
+    }
+   ],
+   "note": "Both full orders give this pick to Las Vegas, but no documented trade was found."
+  },
+  {
+   "id": "2027-6-LAC",
+   "season": 2027,
+   "round": 6,
+   "original": "LAC",
+   "owner": "NO",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "LAC",
+     "to": "NO",
+     "date": "2025-11-04",
+     "detail": "Trevor Penning trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-6-LAR",
+   "season": 2027,
+   "round": 6,
+   "original": "LAR",
+   "owner": "LAR",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-6-LV",
+   "season": 2027,
+   "round": 6,
+   "original": "LV",
+   "owner": "LV",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-6-MIA",
+   "season": 2027,
+   "round": 6,
+   "original": "MIA",
+   "owner": "MIA",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-6-MIN",
+   "season": 2027,
+   "round": 6,
+   "original": "MIN",
+   "owner": "MIN",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "MIN",
+     "to": "NE",
+     "date": "2026-04-25",
+     "detail": "2026 draft-day pick trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    },
+    {
+     "from": "NE",
+     "to": "MIN",
+     "date": "2026-08-30",
+     "detail": "Walter Rouse trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-6-NE",
+   "season": 2027,
+   "round": 6,
+   "original": "NE",
+   "owner": "NE",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-6-NO",
+   "season": 2027,
+   "round": 6,
+   "original": "NO",
+   "owner": "NE",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "NO",
+     "to": "NE",
+     "date": "2025-09-13",
+     "detail": "Ja'Lynn Polk trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-6-NYG",
+   "season": 2027,
+   "round": 6,
+   "original": "NYG",
+   "owner": "NYG",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-6-NYJ",
+   "season": 2027,
+   "round": 6,
+   "original": "NYJ",
+   "owner": "MIN",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "NYJ",
+     "to": "MIN",
+     "date": "2025-08-20",
+     "detail": "Harrison Phillips trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-6-PHI",
+   "season": 2027,
+   "round": 6,
+   "original": "PHI",
+   "owner": "NYJ",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "PHI",
+     "to": "NYJ",
+     "date": "2025-10-29",
+     "detail": "Michael Carter II trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": "Over The Cap still lists Philadelphia. Wikipedia, nflverse and Pro Football Network list the Jets."
+  },
+  {
+   "id": "2027-6-PIT",
+   "season": 2027,
+   "round": 6,
+   "original": "PIT",
+   "owner": "PIT",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "PIT",
+     "to": "DAL",
+     "date": "2025-05-07",
+     "detail": "George Pickens trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    },
+    {
+     "from": "DAL",
+     "to": "PIT",
+     "date": "2026-09-30",
+     "detail": "Joey Porter Jr. trade (conditional pick)",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": "Dallas sent Pittsburgh two sixth-round picks (Aug. 29 and a conditional one on Sept. 30, 2026). Which trade carried which pick is an assumption; the owner is not in doubt."
+  },
+  {
+   "id": "2027-6-SEA",
+   "season": 2027,
+   "round": 6,
+   "original": "SEA",
+   "owner": "LAC",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "SEA",
+     "to": "LAC",
+     "date": "2026-08-30",
+     "detail": "Avery Smith trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-6-SF",
+   "season": 2027,
+   "round": 6,
+   "original": "SF",
+   "owner": "NYJ",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "SF",
+     "to": "KC",
+     "date": "2025-08-20",
+     "detail": "Skyy Moore trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    },
+    {
+     "from": "KC",
+     "to": "NYJ",
+     "date": "2026-03-16",
+     "detail": "Justin Fields trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-6-TB",
+   "season": 2027,
+   "round": 6,
+   "original": "TB",
+   "owner": "TB",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-6-TEN",
+   "season": 2027,
+   "round": 6,
+   "original": "TEN",
+   "owner": "TEN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-6-WAS",
+   "season": 2027,
+   "round": 6,
+   "original": "WAS",
+   "owner": "WAS",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-7-ARI",
+   "season": 2027,
+   "round": 7,
+   "original": "ARI",
+   "owner": "ARI",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-7-ATL",
+   "season": 2027,
+   "round": 7,
+   "original": "ATL",
+   "owner": "ATL",
+   "status": "review",
+   "history": [],
+   "note": "Atlanta owed Seattle a conditional seventh for Michael Jerrell (Aug. 26, 2025), based on his playing time. Over The Cap says Seattle gets the pick; Pro Football Network says Atlanta kept it."
+  },
+  {
+   "id": "2027-7-BAL",
+   "season": 2027,
+   "round": 7,
+   "original": "BAL",
+   "owner": "CAR",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "BAL",
+     "to": "PHI",
+     "date": "2025-11-01",
+     "detail": "Jaire Alexander trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    },
+    {
+     "from": "PHI",
+     "to": "CAR",
+     "date": "2026-03-18",
+     "detail": "Andy Dalton trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-7-BUF",
+   "season": 2027,
+   "round": 7,
+   "original": "BUF",
+   "owner": "KC",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "BUF",
+     "to": "IND",
+     "date": "2026-08-30",
+     "detail": "Sedrick Van Pran-Granger trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    },
+    {
+     "from": "IND",
+     "to": "KC",
+     "date": "2026-11-10",
+     "detail": "Josh Downs trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-7-CAR",
+   "season": 2027,
+   "round": 7,
+   "original": "CAR",
+   "owner": "CAR",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-7-CHI",
+   "season": 2027,
+   "round": 7,
+   "original": "CHI",
+   "owner": "CHI",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-7-CIN",
+   "season": 2027,
+   "round": 7,
+   "original": "CIN",
+   "owner": "CIN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-7-CLE",
+   "season": 2027,
+   "round": 7,
+   "original": "CLE",
+   "owner": "CLE",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-7-DAL",
+   "season": 2027,
+   "round": 7,
+   "original": "DAL",
+   "owner": "BAL",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "DAL",
+     "to": "PHI",
+     "date": "2026-04-23",
+     "detail": "2026 draft-day pick trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    },
+    {
+     "from": "PHI",
+     "to": "BAL",
+     "date": "2026-10-07",
+     "detail": "Cam Jurgens trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-7-DEN",
+   "season": 2027,
+   "round": 7,
+   "original": "DEN",
+   "owner": "DEN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-7-DET",
+   "season": 2027,
+   "round": 7,
+   "original": "DET",
+   "owner": "DET",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-7-GB",
+   "season": 2027,
+   "round": 7,
+   "original": "GB",
+   "owner": "GB",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-7-HOU",
+   "season": 2027,
+   "round": 7,
+   "original": "HOU",
+   "owner": "DET",
+   "status": "review",
+   "history": [
+    {
+     "from": "HOU",
+     "to": "DET",
+     "date": "2026-03-02",
+     "detail": "David Montgomery trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": "Houston sent one of its two sevenths (its own and the Chargers' conditional pick) to Cleveland and the other to Detroit. Pro Football Network gives Cleveland the Chargers' pick; Over The Cap gives it to Detroit."
+  },
+  {
+   "id": "2027-7-IND",
+   "season": 2027,
+   "round": 7,
+   "original": "IND",
+   "owner": "IND",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-7-JAX",
+   "season": 2027,
+   "round": 7,
+   "original": "JAX",
+   "owner": "JAX",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-7-KC",
+   "season": 2027,
+   "round": 7,
+   "original": "KC",
+   "owner": "SF",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "KC",
+     "to": "SF",
+     "date": "2025-08-20",
+     "detail": "Skyy Moore trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": "Over The Cap lists Atlanta here, reading the Kansas City to Atlanta trade as this pick instead of the Jets' one."
+  },
+  {
+   "id": "2027-7-LAC",
+   "season": 2027,
+   "round": 7,
+   "original": "LAC",
+   "owner": "CLE",
+   "status": "review",
+   "history": [
+    {
+     "from": "LAC",
+     "to": "HOU",
+     "date": "2025-08-26",
+     "detail": "Austin Deculus trade (conditional)",
+     "source": "Wikipedia: 2027 NFL draft"
+    },
+    {
+     "from": "HOU",
+     "to": "CLE",
+     "date": "2025-09-29",
+     "detail": "Cam Robinson trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": "Houston sent one of its two sevenths (its own and the Chargers' conditional pick) to Cleveland and the other to Detroit. Pro Football Network gives Cleveland the Chargers' pick; Over The Cap gives it to Detroit."
+  },
+  {
+   "id": "2027-7-LAR",
+   "season": 2027,
+   "round": 7,
+   "original": "LAR",
+   "owner": "LAC",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "LAR",
+     "to": "BAL",
+     "date": "2024-11-05",
+     "detail": "Tre'Davious White trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    },
+    {
+     "from": "BAL",
+     "to": "LAC",
+     "date": "2025-10-07",
+     "detail": "Odafe Oweh trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-7-LV",
+   "season": 2027,
+   "round": 7,
+   "original": "LV",
+   "owner": "BUF",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "LV",
+     "to": "BUF",
+     "date": "2026-04-25",
+     "detail": "2026 draft-day pick trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-7-MIA",
+   "season": 2027,
+   "round": 7,
+   "original": "MIA",
+   "owner": "PIT",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "MIA",
+     "to": "PIT",
+     "date": "2025-06-30",
+     "detail": "Minkah Fitzpatrick and Jalen Ramsey trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-7-MIN",
+   "season": 2027,
+   "round": 7,
+   "original": "MIN",
+   "owner": "PHI",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "MIN",
+     "to": "NYJ",
+     "date": "2025-08-20",
+     "detail": "Harrison Phillips trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    },
+    {
+     "from": "NYJ",
+     "to": "PHI",
+     "date": "2025-10-29",
+     "detail": "Michael Carter II trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-7-NE",
+   "season": 2027,
+   "round": 7,
+   "original": "NE",
+   "owner": "DAL",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "NE",
+     "to": "HOU",
+     "date": "2026-04-07",
+     "detail": "Pick trade",
+     "source": "nflverse trades.csv"
+    },
+    {
+     "from": "HOU",
+     "to": "DAL",
+     "date": "2026-08-30",
+     "detail": "Nate Thomas trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": "Over The Cap still lists Houston. Wikipedia and Pro Football Network list Dallas."
+  },
+  {
+   "id": "2027-7-NO",
+   "season": 2027,
+   "round": 7,
+   "original": "NO",
+   "owner": "DEN",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "NO",
+     "to": "DEN",
+     "date": "2025-08-20",
+     "detail": "Devaughn Vele trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-7-NYG",
+   "season": 2027,
+   "round": 7,
+   "original": "NYG",
+   "owner": "MIA",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "NYG",
+     "to": "MIA",
+     "date": "2025-07-01",
+     "detail": "Darren Waller trade (conditional)",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-7-NYJ",
+   "season": 2027,
+   "round": 7,
+   "original": "NYJ",
+   "owner": "ATL",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "NYJ",
+     "to": "KC",
+     "date": "2025-08-24",
+     "detail": "Conditional pick trade",
+     "source": "nflverse trades.csv"
+    },
+    {
+     "from": "KC",
+     "to": "ATL",
+     "date": "2026-06-16",
+     "detail": "Wanya Morris trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": "Over The Cap still lists Kansas City for this pick."
+  },
+  {
+   "id": "2027-7-PHI",
+   "season": 2027,
+   "round": 7,
+   "original": "PHI",
+   "owner": "NE",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "PHI",
+     "to": "MIN",
+     "date": "2025-08-24",
+     "detail": "Sam Howell trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    },
+    {
+     "from": "MIN",
+     "to": "NE",
+     "date": "2026-08-30",
+     "detail": "Walter Rouse trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-7-PIT",
+   "season": 2027,
+   "round": 7,
+   "original": "PIT",
+   "owner": "PIT",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-7-SEA",
+   "season": 2027,
+   "round": 7,
+   "original": "SEA",
+   "owner": "SEA",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-7-SF",
+   "season": 2027,
+   "round": 7,
+   "original": "SF",
+   "owner": "ARI",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "SF",
+     "to": "HOU",
+     "date": "2026-08-31",
+     "detail": "Jarrett Patterson trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    },
+    {
+     "from": "HOU",
+     "to": "ARI",
+     "date": "2026-10-12",
+     "detail": "Marvin Harrison Jr. trade",
+     "source": "Wikipedia: 2027 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2027-7-TB",
+   "season": 2027,
+   "round": 7,
+   "original": "TB",
+   "owner": "TB",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-7-TEN",
+   "season": 2027,
+   "round": 7,
+   "original": "TEN",
+   "owner": "TEN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2027-7-WAS",
+   "season": 2027,
+   "round": 7,
+   "original": "WAS",
+   "owner": "WAS",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-1-ARI",
+   "season": 2028,
+   "round": 1,
+   "original": "ARI",
+   "owner": "ARI",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-1-ATL",
+   "season": 2028,
+   "round": 1,
+   "original": "ATL",
+   "owner": "ATL",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-1-BAL",
+   "season": 2028,
+   "round": 1,
+   "original": "BAL",
+   "owner": "BAL",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-1-BUF",
+   "season": 2028,
+   "round": 1,
+   "original": "BUF",
+   "owner": "BUF",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-1-CAR",
+   "season": 2028,
+   "round": 1,
+   "original": "CAR",
+   "owner": "CAR",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-1-CHI",
+   "season": 2028,
+   "round": 1,
+   "original": "CHI",
+   "owner": "TEN",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "CHI",
+     "to": "TEN",
+     "date": "2026-10-29",
+     "detail": "Jeffery Simmons trade",
+     "source": "Wikipedia: 2028 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2028-1-CIN",
+   "season": 2028,
+   "round": 1,
+   "original": "CIN",
+   "owner": "CIN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-1-CLE",
+   "season": 2028,
+   "round": 1,
+   "original": "CLE",
+   "owner": "CLE",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-1-DAL",
+   "season": 2028,
+   "round": 1,
+   "original": "DAL",
+   "owner": "DAL",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-1-DEN",
+   "season": 2028,
+   "round": 1,
+   "original": "DEN",
+   "owner": "DEN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-1-DET",
+   "season": 2028,
+   "round": 1,
+   "original": "DET",
+   "owner": "DET",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-1-GB",
+   "season": 2028,
+   "round": 1,
+   "original": "GB",
+   "owner": "GB",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-1-HOU",
+   "season": 2028,
+   "round": 1,
+   "original": "HOU",
+   "owner": "HOU",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-1-IND",
+   "season": 2028,
+   "round": 1,
+   "original": "IND",
+   "owner": "IND",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-1-JAX",
+   "season": 2028,
+   "round": 1,
+   "original": "JAX",
+   "owner": "JAX",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-1-KC",
+   "season": 2028,
+   "round": 1,
+   "original": "KC",
+   "owner": "KC",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-1-LAC",
+   "season": 2028,
+   "round": 1,
+   "original": "LAC",
+   "owner": "LAC",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-1-LAR",
+   "season": 2028,
+   "round": 1,
+   "original": "LAR",
+   "owner": "LAR",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-1-LV",
+   "season": 2028,
+   "round": 1,
+   "original": "LV",
+   "owner": "LV",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-1-MIA",
+   "season": 2028,
+   "round": 1,
+   "original": "MIA",
+   "owner": "MIA",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-1-MIN",
+   "season": 2028,
+   "round": 1,
+   "original": "MIN",
+   "owner": "MIN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-1-NE",
+   "season": 2028,
+   "round": 1,
+   "original": "NE",
+   "owner": "PHI",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "NE",
+     "to": "PHI",
+     "date": "2026-06-01",
+     "detail": "A.J. Brown trade",
+     "source": "Wikipedia: 2028 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2028-1-NO",
+   "season": 2028,
+   "round": 1,
+   "original": "NO",
+   "owner": "NO",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-1-NYG",
+   "season": 2028,
+   "round": 1,
+   "original": "NYG",
+   "owner": "NYG",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-1-NYJ",
+   "season": 2028,
+   "round": 1,
+   "original": "NYJ",
+   "owner": "NYJ",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-1-PHI",
+   "season": 2028,
+   "round": 1,
+   "original": "PHI",
+   "owner": "PHI",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-1-PIT",
+   "season": 2028,
+   "round": 1,
+   "original": "PIT",
+   "owner": "PIT",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-1-SEA",
+   "season": 2028,
+   "round": 1,
+   "original": "SEA",
+   "owner": "SEA",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-1-SF",
+   "season": 2028,
+   "round": 1,
+   "original": "SF",
+   "owner": "SF",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-1-TB",
+   "season": 2028,
+   "round": 1,
+   "original": "TB",
+   "owner": "TB",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-1-TEN",
+   "season": 2028,
+   "round": 1,
+   "original": "TEN",
+   "owner": "TEN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-1-WAS",
+   "season": 2028,
+   "round": 1,
+   "original": "WAS",
+   "owner": "WAS",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-2-ARI",
+   "season": 2028,
+   "round": 2,
+   "original": "ARI",
+   "owner": "ARI",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-2-ATL",
+   "season": 2028,
+   "round": 2,
+   "original": "ATL",
+   "owner": "ATL",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-2-BAL",
+   "season": 2028,
+   "round": 2,
+   "original": "BAL",
+   "owner": "PHI",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "BAL",
+     "to": "PHI",
+     "date": "2026-10-07",
+     "detail": "Cam Jurgens trade",
+     "source": "Wikipedia: 2028 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2028-2-BUF",
+   "season": 2028,
+   "round": 2,
+   "original": "BUF",
+   "owner": "BUF",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-2-CAR",
+   "season": 2028,
+   "round": 2,
+   "original": "CAR",
+   "owner": "CAR",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-2-CHI",
+   "season": 2028,
+   "round": 2,
+   "original": "CHI",
+   "owner": "CHI",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-2-CIN",
+   "season": 2028,
+   "round": 2,
+   "original": "CIN",
+   "owner": "CIN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-2-CLE",
+   "season": 2028,
+   "round": 2,
+   "original": "CLE",
+   "owner": "CLE",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-2-DAL",
+   "season": 2028,
+   "round": 2,
+   "original": "DAL",
+   "owner": "PIT",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "DAL",
+     "to": "PIT",
+     "date": "2026-09-30",
+     "detail": "Joey Porter Jr. trade",
+     "source": "Wikipedia: 2028 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2028-2-DEN",
+   "season": 2028,
+   "round": 2,
+   "original": "DEN",
+   "owner": "DEN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-2-DET",
+   "season": 2028,
+   "round": 2,
+   "original": "DET",
+   "owner": "DET",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-2-GB",
+   "season": 2028,
+   "round": 2,
+   "original": "GB",
+   "owner": "GB",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-2-HOU",
+   "season": 2028,
+   "round": 2,
+   "original": "HOU",
+   "owner": "HOU",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-2-IND",
+   "season": 2028,
+   "round": 2,
+   "original": "IND",
+   "owner": "IND",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-2-JAX",
+   "season": 2028,
+   "round": 2,
+   "original": "JAX",
+   "owner": "JAX",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-2-KC",
+   "season": 2028,
+   "round": 2,
+   "original": "KC",
+   "owner": "KC",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-2-LAC",
+   "season": 2028,
+   "round": 2,
+   "original": "LAC",
+   "owner": "LAC",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-2-LAR",
+   "season": 2028,
+   "round": 2,
+   "original": "LAR",
+   "owner": "CLE",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "LAR",
+     "to": "CLE",
+     "date": "2026-06-01",
+     "detail": "Myles Garrett trade",
+     "source": "Wikipedia: 2028 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2028-2-LV",
+   "season": 2028,
+   "round": 2,
+   "original": "LV",
+   "owner": "LV",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-2-MIA",
+   "season": 2028,
+   "round": 2,
+   "original": "MIA",
+   "owner": "MIA",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-2-MIN",
+   "season": 2028,
+   "round": 2,
+   "original": "MIN",
+   "owner": "MIN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-2-NE",
+   "season": 2028,
+   "round": 2,
+   "original": "NE",
+   "owner": "NE",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-2-NO",
+   "season": 2028,
+   "round": 2,
+   "original": "NO",
+   "owner": "NO",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-2-NYG",
+   "season": 2028,
+   "round": 2,
+   "original": "NYG",
+   "owner": "NYG",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-2-NYJ",
+   "season": 2028,
+   "round": 2,
+   "original": "NYJ",
+   "owner": "NYJ",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-2-PHI",
+   "season": 2028,
+   "round": 2,
+   "original": "PHI",
+   "owner": "PHI",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-2-PIT",
+   "season": 2028,
+   "round": 2,
+   "original": "PIT",
+   "owner": "PIT",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-2-SEA",
+   "season": 2028,
+   "round": 2,
+   "original": "SEA",
+   "owner": "SEA",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-2-SF",
+   "season": 2028,
+   "round": 2,
+   "original": "SF",
+   "owner": "SF",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-2-TB",
+   "season": 2028,
+   "round": 2,
+   "original": "TB",
+   "owner": "TB",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-2-TEN",
+   "season": 2028,
+   "round": 2,
+   "original": "TEN",
+   "owner": "TEN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-2-WAS",
+   "season": 2028,
+   "round": 2,
+   "original": "WAS",
+   "owner": "WAS",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-3-ARI",
+   "season": 2028,
+   "round": 3,
+   "original": "ARI",
+   "owner": "ARI",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-3-ATL",
+   "season": 2028,
+   "round": 3,
+   "original": "ATL",
+   "owner": "ATL",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-3-BAL",
+   "season": 2028,
+   "round": 3,
+   "original": "BAL",
+   "owner": "BAL",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-3-BUF",
+   "season": 2028,
+   "round": 3,
+   "original": "BUF",
+   "owner": "BUF",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-3-CAR",
+   "season": 2028,
+   "round": 3,
+   "original": "CAR",
+   "owner": "CAR",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-3-CHI",
+   "season": 2028,
+   "round": 3,
+   "original": "CHI",
+   "owner": "CHI",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-3-CIN",
+   "season": 2028,
+   "round": 3,
+   "original": "CIN",
+   "owner": "CIN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-3-CLE",
+   "season": 2028,
+   "round": 3,
+   "original": "CLE",
+   "owner": "CLE",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-3-DAL",
+   "season": 2028,
+   "round": 3,
+   "original": "DAL",
+   "owner": "DAL",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-3-DEN",
+   "season": 2028,
+   "round": 3,
+   "original": "DEN",
+   "owner": "DEN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-3-DET",
+   "season": 2028,
+   "round": 3,
+   "original": "DET",
+   "owner": "DET",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-3-GB",
+   "season": 2028,
+   "round": 3,
+   "original": "GB",
+   "owner": "GB",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-3-HOU",
+   "season": 2028,
+   "round": 3,
+   "original": "HOU",
+   "owner": "HOU",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-3-IND",
+   "season": 2028,
+   "round": 3,
+   "original": "IND",
+   "owner": "IND",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-3-JAX",
+   "season": 2028,
+   "round": 3,
+   "original": "JAX",
+   "owner": "JAX",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-3-KC",
+   "season": 2028,
+   "round": 3,
+   "original": "KC",
+   "owner": "KC",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-3-LAC",
+   "season": 2028,
+   "round": 3,
+   "original": "LAC",
+   "owner": "LAC",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-3-LAR",
+   "season": 2028,
+   "round": 3,
+   "original": "LAR",
+   "owner": "LAR",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-3-LV",
+   "season": 2028,
+   "round": 3,
+   "original": "LV",
+   "owner": "LV",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-3-MIA",
+   "season": 2028,
+   "round": 3,
+   "original": "MIA",
+   "owner": "MIA",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-3-MIN",
+   "season": 2028,
+   "round": 3,
+   "original": "MIN",
+   "owner": "MIN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-3-NE",
+   "season": 2028,
+   "round": 3,
+   "original": "NE",
+   "owner": "NE",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-3-NO",
+   "season": 2028,
+   "round": 3,
+   "original": "NO",
+   "owner": "NO",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-3-NYG",
+   "season": 2028,
+   "round": 3,
+   "original": "NYG",
+   "owner": "NYG",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-3-NYJ",
+   "season": 2028,
+   "round": 3,
+   "original": "NYJ",
+   "owner": "NYJ",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-3-PHI",
+   "season": 2028,
+   "round": 3,
+   "original": "PHI",
+   "owner": "PHI",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-3-PIT",
+   "season": 2028,
+   "round": 3,
+   "original": "PIT",
+   "owner": "PIT",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-3-SEA",
+   "season": 2028,
+   "round": 3,
+   "original": "SEA",
+   "owner": "SEA",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-3-SF",
+   "season": 2028,
+   "round": 3,
+   "original": "SF",
+   "owner": "SF",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-3-TB",
+   "season": 2028,
+   "round": 3,
+   "original": "TB",
+   "owner": "TB",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-3-TEN",
+   "season": 2028,
+   "round": 3,
+   "original": "TEN",
+   "owner": "TEN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-3-WAS",
+   "season": 2028,
+   "round": 3,
+   "original": "WAS",
+   "owner": "WAS",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-4-ARI",
+   "season": 2028,
+   "round": 4,
+   "original": "ARI",
+   "owner": "ARI",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-4-ATL",
+   "season": 2028,
+   "round": 4,
+   "original": "ATL",
+   "owner": "ATL",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-4-BAL",
+   "season": 2028,
+   "round": 4,
+   "original": "BAL",
+   "owner": "BAL",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-4-BUF",
+   "season": 2028,
+   "round": 4,
+   "original": "BUF",
+   "owner": "BUF",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-4-CAR",
+   "season": 2028,
+   "round": 4,
+   "original": "CAR",
+   "owner": "CAR",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-4-CHI",
+   "season": 2028,
+   "round": 4,
+   "original": "CHI",
+   "owner": "CHI",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-4-CIN",
+   "season": 2028,
+   "round": 4,
+   "original": "CIN",
+   "owner": "CIN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-4-CLE",
+   "season": 2028,
+   "round": 4,
+   "original": "CLE",
+   "owner": "CLE",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-4-DAL",
+   "season": 2028,
+   "round": 4,
+   "original": "DAL",
+   "owner": "DAL",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-4-DEN",
+   "season": 2028,
+   "round": 4,
+   "original": "DEN",
+   "owner": "DEN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-4-DET",
+   "season": 2028,
+   "round": 4,
+   "original": "DET",
+   "owner": "DET",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-4-GB",
+   "season": 2028,
+   "round": 4,
+   "original": "GB",
+   "owner": "GB",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-4-HOU",
+   "season": 2028,
+   "round": 4,
+   "original": "HOU",
+   "owner": "HOU",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-4-IND",
+   "season": 2028,
+   "round": 4,
+   "original": "IND",
+   "owner": "IND",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-4-JAX",
+   "season": 2028,
+   "round": 4,
+   "original": "JAX",
+   "owner": "JAX",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-4-KC",
+   "season": 2028,
+   "round": 4,
+   "original": "KC",
+   "owner": "KC",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-4-LAC",
+   "season": 2028,
+   "round": 4,
+   "original": "LAC",
+   "owner": "LAC",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-4-LAR",
+   "season": 2028,
+   "round": 4,
+   "original": "LAR",
+   "owner": "LAR",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-4-LV",
+   "season": 2028,
+   "round": 4,
+   "original": "LV",
+   "owner": "LV",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-4-MIA",
+   "season": 2028,
+   "round": 4,
+   "original": "MIA",
+   "owner": "MIA",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-4-MIN",
+   "season": 2028,
+   "round": 4,
+   "original": "MIN",
+   "owner": "MIN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-4-NE",
+   "season": 2028,
+   "round": 4,
+   "original": "NE",
+   "owner": "NE",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-4-NO",
+   "season": 2028,
+   "round": 4,
+   "original": "NO",
+   "owner": "NO",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-4-NYG",
+   "season": 2028,
+   "round": 4,
+   "original": "NYG",
+   "owner": "NYG",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-4-NYJ",
+   "season": 2028,
+   "round": 4,
+   "original": "NYJ",
+   "owner": "NYJ",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-4-PHI",
+   "season": 2028,
+   "round": 4,
+   "original": "PHI",
+   "owner": "PHI",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-4-PIT",
+   "season": 2028,
+   "round": 4,
+   "original": "PIT",
+   "owner": "PIT",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-4-SEA",
+   "season": 2028,
+   "round": 4,
+   "original": "SEA",
+   "owner": "SEA",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-4-SF",
+   "season": 2028,
+   "round": 4,
+   "original": "SF",
+   "owner": "SF",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-4-TB",
+   "season": 2028,
+   "round": 4,
+   "original": "TB",
+   "owner": "TB",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-4-TEN",
+   "season": 2028,
+   "round": 4,
+   "original": "TEN",
+   "owner": "TEN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-4-WAS",
+   "season": 2028,
+   "round": 4,
+   "original": "WAS",
+   "owner": "WAS",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-5-ARI",
+   "season": 2028,
+   "round": 5,
+   "original": "ARI",
+   "owner": "ARI",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-5-ATL",
+   "season": 2028,
+   "round": 5,
+   "original": "ATL",
+   "owner": "ATL",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-5-BAL",
+   "season": 2028,
+   "round": 5,
+   "original": "BAL",
+   "owner": "BAL",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-5-BUF",
+   "season": 2028,
+   "round": 5,
+   "original": "BUF",
+   "owner": "BUF",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-5-CAR",
+   "season": 2028,
+   "round": 5,
+   "original": "CAR",
+   "owner": "CAR",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-5-CHI",
+   "season": 2028,
+   "round": 5,
+   "original": "CHI",
+   "owner": "CHI",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-5-CIN",
+   "season": 2028,
+   "round": 5,
+   "original": "CIN",
+   "owner": "CIN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-5-CLE",
+   "season": 2028,
+   "round": 5,
+   "original": "CLE",
+   "owner": "CLE",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-5-DAL",
+   "season": 2028,
+   "round": 5,
+   "original": "DAL",
+   "owner": "DAL",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-5-DEN",
+   "season": 2028,
+   "round": 5,
+   "original": "DEN",
+   "owner": "DEN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-5-DET",
+   "season": 2028,
+   "round": 5,
+   "original": "DET",
+   "owner": "DET",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-5-GB",
+   "season": 2028,
+   "round": 5,
+   "original": "GB",
+   "owner": "GB",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-5-HOU",
+   "season": 2028,
+   "round": 5,
+   "original": "HOU",
+   "owner": "HOU",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-5-IND",
+   "season": 2028,
+   "round": 5,
+   "original": "IND",
+   "owner": "IND",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-5-JAX",
+   "season": 2028,
+   "round": 5,
+   "original": "JAX",
+   "owner": "ATL",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "JAX",
+     "to": "ATL",
+     "date": "2026-11-09",
+     "detail": "Jessie Bates trade",
+     "source": "Wikipedia: 2028 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2028-5-KC",
+   "season": 2028,
+   "round": 5,
+   "original": "KC",
+   "owner": "KC",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-5-LAC",
+   "season": 2028,
+   "round": 5,
+   "original": "LAC",
+   "owner": "LAC",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-5-LAR",
+   "season": 2028,
+   "round": 5,
+   "original": "LAR",
+   "owner": "LAR",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-5-LV",
+   "season": 2028,
+   "round": 5,
+   "original": "LV",
+   "owner": "LV",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-5-MIA",
+   "season": 2028,
+   "round": 5,
+   "original": "MIA",
+   "owner": "MIA",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-5-MIN",
+   "season": 2028,
+   "round": 5,
+   "original": "MIN",
+   "owner": "MIN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-5-NE",
+   "season": 2028,
+   "round": 5,
+   "original": "NE",
+   "owner": "NE",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-5-NO",
+   "season": 2028,
+   "round": 5,
+   "original": "NO",
+   "owner": "NO",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-5-NYG",
+   "season": 2028,
+   "round": 5,
+   "original": "NYG",
+   "owner": "NYG",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-5-NYJ",
+   "season": 2028,
+   "round": 5,
+   "original": "NYJ",
+   "owner": "NYJ",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-5-PHI",
+   "season": 2028,
+   "round": 5,
+   "original": "PHI",
+   "owner": "PHI",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-5-PIT",
+   "season": 2028,
+   "round": 5,
+   "original": "PIT",
+   "owner": "PIT",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-5-SEA",
+   "season": 2028,
+   "round": 5,
+   "original": "SEA",
+   "owner": "IND",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "SEA",
+     "to": "IND",
+     "date": "2026-10-27",
+     "detail": "Quenton Nelson trade",
+     "source": "Wikipedia: 2028 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2028-5-SF",
+   "season": 2028,
+   "round": 5,
+   "original": "SF",
+   "owner": "SF",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-5-TB",
+   "season": 2028,
+   "round": 5,
+   "original": "TB",
+   "owner": "TB",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-5-TEN",
+   "season": 2028,
+   "round": 5,
+   "original": "TEN",
+   "owner": "CHI",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "TEN",
+     "to": "CHI",
+     "date": "2026-10-29",
+     "detail": "Jeffery Simmons trade",
+     "source": "Wikipedia: 2028 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2028-5-WAS",
+   "season": 2028,
+   "round": 5,
+   "original": "WAS",
+   "owner": "WAS",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-6-ARI",
+   "season": 2028,
+   "round": 6,
+   "original": "ARI",
+   "owner": "NO",
+   "status": "review",
+   "history": [
+    {
+     "from": "ARI",
+     "to": "NO",
+     "date": null,
+     "detail": "Trade details not available",
+     "source": "Pro Football Network: draft order page"
+    }
+   ],
+   "note": "Listed by Pro Football Network only. No second source found yet."
+  },
+  {
+   "id": "2028-6-ATL",
+   "season": 2028,
+   "round": 6,
+   "original": "ATL",
+   "owner": "ATL",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-6-BAL",
+   "season": 2028,
+   "round": 6,
+   "original": "BAL",
+   "owner": "ATL",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "BAL",
+     "to": "ATL",
+     "date": "2026-11-10",
+     "detail": "Ryan Neuzil trade",
+     "source": "Wikipedia: 2028 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2028-6-BUF",
+   "season": 2028,
+   "round": 6,
+   "original": "BUF",
+   "owner": "BUF",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-6-CAR",
+   "season": 2028,
+   "round": 6,
+   "original": "CAR",
+   "owner": "LAC",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "CAR",
+     "to": "LAC",
+     "date": "2026-08-30",
+     "detail": "TeRah Edwards trade",
+     "source": "Wikipedia: 2028 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2028-6-CHI",
+   "season": 2028,
+   "round": 6,
+   "original": "CHI",
+   "owner": "CHI",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-6-CIN",
+   "season": 2028,
+   "round": 6,
+   "original": "CIN",
+   "owner": "CIN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-6-CLE",
+   "season": 2028,
+   "round": 6,
+   "original": "CLE",
+   "owner": "CLE",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-6-DAL",
+   "season": 2028,
+   "round": 6,
+   "original": "DAL",
+   "owner": "DAL",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-6-DEN",
+   "season": 2028,
+   "round": 6,
+   "original": "DEN",
+   "owner": "DEN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-6-DET",
+   "season": 2028,
+   "round": 6,
+   "original": "DET",
+   "owner": "NYJ",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "DET",
+     "to": "NYJ",
+     "date": "2026-11-09",
+     "detail": "Andre Cisco trade",
+     "source": "Wikipedia: 2028 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2028-6-GB",
+   "season": 2028,
+   "round": 6,
+   "original": "GB",
+   "owner": "PIT",
+   "status": "review",
+   "history": [
+    {
+     "from": "GB",
+     "to": "PIT",
+     "date": null,
+     "detail": "Trade details not available",
+     "source": "Pro Football Network: draft order page"
+    }
+   ],
+   "note": "Listed by Pro Football Network only. No second source found yet."
+  },
+  {
+   "id": "2028-6-HOU",
+   "season": 2028,
+   "round": 6,
+   "original": "HOU",
+   "owner": "NO",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "HOU",
+     "to": "NO",
+     "date": "2026-03-10",
+     "detail": "Pick trade",
+     "source": "nflverse trades.csv"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2028-6-IND",
+   "season": 2028,
+   "round": 6,
+   "original": "IND",
+   "owner": "IND",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-6-JAX",
+   "season": 2028,
+   "round": 6,
+   "original": "JAX",
+   "owner": "GB",
+   "status": "review",
+   "history": [
+    {
+     "from": "JAX",
+     "to": "MIA",
+     "date": "2026-08-29",
+     "detail": "Quinn Ewers trade",
+     "source": "Wikipedia: 2028 NFL draft"
+    },
+    {
+     "from": "MIA",
+     "to": "GB",
+     "date": null,
+     "detail": "Trade details not available",
+     "source": "Pro Football Network: draft order page"
+    }
+   ],
+   "note": "The move from Miami to Green Bay is listed by Pro Football Network only. Jacksonville also owes New Orleans a conditional sixth (Davon Godchaux trade)."
+  },
+  {
+   "id": "2028-6-KC",
+   "season": 2028,
+   "round": 6,
+   "original": "KC",
+   "owner": "BAL",
+   "status": "review",
+   "history": [
+    {
+     "from": "KC",
+     "to": "BAL",
+     "date": null,
+     "detail": "Trade details not available",
+     "source": "Pro Football Network: draft order page"
+    }
+   ],
+   "note": "Listed by Pro Football Network only. No second source found yet."
+  },
+  {
+   "id": "2028-6-LAC",
+   "season": 2028,
+   "round": 6,
+   "original": "LAC",
+   "owner": "LAC",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-6-LAR",
+   "season": 2028,
+   "round": 6,
+   "original": "LAR",
+   "owner": "LAR",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-6-LV",
+   "season": 2028,
+   "round": 6,
+   "original": "LV",
+   "owner": "LV",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-6-MIA",
+   "season": 2028,
+   "round": 6,
+   "original": "MIA",
+   "owner": "NE",
+   "status": "review",
+   "history": [
+    {
+     "from": "MIA",
+     "to": "NE",
+     "date": null,
+     "detail": "Trade details not available",
+     "source": "Pro Football Network: draft order page"
+    }
+   ],
+   "note": "Listed by Pro Football Network only. No second source found yet."
+  },
+  {
+   "id": "2028-6-MIN",
+   "season": 2028,
+   "round": 6,
+   "original": "MIN",
+   "owner": "MIN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-6-NE",
+   "season": 2028,
+   "round": 6,
+   "original": "NE",
+   "owner": "NE",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-6-NO",
+   "season": 2028,
+   "round": 6,
+   "original": "NO",
+   "owner": "DAL",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "NO",
+     "to": "DAL",
+     "date": "2025-08-27",
+     "detail": "Asim Richards trade",
+     "source": "Wikipedia: 2028 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2028-6-NYG",
+   "season": 2028,
+   "round": 6,
+   "original": "NYG",
+   "owner": "NYG",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-6-NYJ",
+   "season": 2028,
+   "round": 6,
+   "original": "NYJ",
+   "owner": "NYJ",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-6-PHI",
+   "season": 2028,
+   "round": 6,
+   "original": "PHI",
+   "owner": "PHI",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-6-PIT",
+   "season": 2028,
+   "round": 6,
+   "original": "PIT",
+   "owner": "PIT",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-6-SEA",
+   "season": 2028,
+   "round": 6,
+   "original": "SEA",
+   "owner": "SEA",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-6-SF",
+   "season": 2028,
+   "round": 6,
+   "original": "SF",
+   "owner": "SF",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-6-TB",
+   "season": 2028,
+   "round": 6,
+   "original": "TB",
+   "owner": "TB",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-6-TEN",
+   "season": 2028,
+   "round": 6,
+   "original": "TEN",
+   "owner": "TEN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-6-WAS",
+   "season": 2028,
+   "round": 6,
+   "original": "WAS",
+   "owner": "WAS",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-7-ARI",
+   "season": 2028,
+   "round": 7,
+   "original": "ARI",
+   "owner": "ARI",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-7-ATL",
+   "season": 2028,
+   "round": 7,
+   "original": "ATL",
+   "owner": "ATL",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-7-BAL",
+   "season": 2028,
+   "round": 7,
+   "original": "BAL",
+   "owner": "ARI",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "BAL",
+     "to": "ARI",
+     "date": "2026-11-06",
+     "detail": "Jacoby Brissett trade",
+     "source": "Wikipedia: 2028 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2028-7-BUF",
+   "season": 2028,
+   "round": 7,
+   "original": "BUF",
+   "owner": "BUF",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-7-CAR",
+   "season": 2028,
+   "round": 7,
+   "original": "CAR",
+   "owner": "CAR",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-7-CHI",
+   "season": 2028,
+   "round": 7,
+   "original": "CHI",
+   "owner": "CHI",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-7-CIN",
+   "season": 2028,
+   "round": 7,
+   "original": "CIN",
+   "owner": "CIN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-7-CLE",
+   "season": 2028,
+   "round": 7,
+   "original": "CLE",
+   "owner": "LAR",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "CLE",
+     "to": "LAR",
+     "date": "2025-08-26",
+     "detail": "KT Leveston trade",
+     "source": "Wikipedia: 2028 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2028-7-DAL",
+   "season": 2028,
+   "round": 7,
+   "original": "DAL",
+   "owner": "NO",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "DAL",
+     "to": "NO",
+     "date": "2025-08-27",
+     "detail": "Asim Richards trade",
+     "source": "Wikipedia: 2028 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2028-7-DEN",
+   "season": 2028,
+   "round": 7,
+   "original": "DEN",
+   "owner": "DEN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-7-DET",
+   "season": 2028,
+   "round": 7,
+   "original": "DET",
+   "owner": "DET",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-7-GB",
+   "season": 2028,
+   "round": 7,
+   "original": "GB",
+   "owner": "LAR",
+   "status": "review",
+   "history": [
+    {
+     "from": "GB",
+     "to": "LAR",
+     "date": null,
+     "detail": "Trade details not available",
+     "source": "Pro Football Network: draft order page"
+    }
+   ],
+   "note": "Listed by Pro Football Network only. No second source found yet."
+  },
+  {
+   "id": "2028-7-HOU",
+   "season": 2028,
+   "round": 7,
+   "original": "HOU",
+   "owner": "HOU",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-7-IND",
+   "season": 2028,
+   "round": 7,
+   "original": "IND",
+   "owner": "IND",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-7-JAX",
+   "season": 2028,
+   "round": 7,
+   "original": "JAX",
+   "owner": "ARI",
+   "status": "review",
+   "history": [
+    {
+     "from": "JAX",
+     "to": "ARI",
+     "date": null,
+     "detail": "Trade details not available",
+     "source": "Pro Football Network: draft order page"
+    }
+   ],
+   "note": "Listed by Pro Football Network only. No second source found yet."
+  },
+  {
+   "id": "2028-7-KC",
+   "season": 2028,
+   "round": 7,
+   "original": "KC",
+   "owner": "NYG",
+   "status": "review",
+   "history": [
+    {
+     "from": "KC",
+     "to": "NYG",
+     "date": null,
+     "detail": "Trade details not available",
+     "source": "Pro Football Network: draft order page"
+    }
+   ],
+   "note": "Listed by Pro Football Network only. No second source found yet."
+  },
+  {
+   "id": "2028-7-LAC",
+   "season": 2028,
+   "round": 7,
+   "original": "LAC",
+   "owner": "LAC",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-7-LAR",
+   "season": 2028,
+   "round": 7,
+   "original": "LAR",
+   "owner": "LAR",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-7-LV",
+   "season": 2028,
+   "round": 7,
+   "original": "LV",
+   "owner": "LV",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-7-MIA",
+   "season": 2028,
+   "round": 7,
+   "original": "MIA",
+   "owner": "MIA",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-7-MIN",
+   "season": 2028,
+   "round": 7,
+   "original": "MIN",
+   "owner": "MIN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-7-NE",
+   "season": 2028,
+   "round": 7,
+   "original": "NE",
+   "owner": "ARI",
+   "status": "review",
+   "history": [
+    {
+     "from": "NE",
+     "to": "NO",
+     "date": "2025-09-13",
+     "detail": "Ja'Lynn Polk trade",
+     "source": "Wikipedia: 2028 NFL draft"
+    },
+    {
+     "from": "NO",
+     "to": "ARI",
+     "date": null,
+     "detail": "Trade details not available",
+     "source": "Pro Football Network: draft order page"
+    }
+   ],
+   "note": "The move from New Orleans to Arizona is listed by Pro Football Network only."
+  },
+  {
+   "id": "2028-7-NO",
+   "season": 2028,
+   "round": 7,
+   "original": "NO",
+   "owner": "NE",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "NO",
+     "to": "HOU",
+     "date": "2026-03-10",
+     "detail": "Pick trade",
+     "source": "nflverse trades.csv"
+    },
+    {
+     "from": "HOU",
+     "to": "NE",
+     "date": "2026-08-25",
+     "detail": "Kayshon Boutte trade",
+     "source": "Wikipedia: 2028 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2028-7-NYG",
+   "season": 2028,
+   "round": 7,
+   "original": "NYG",
+   "owner": "BAL",
+   "status": "review",
+   "history": [
+    {
+     "from": "NYG",
+     "to": "BAL",
+     "date": null,
+     "detail": "Trade details not available",
+     "source": "Pro Football Network: draft order page"
+    }
+   ],
+   "note": "Listed by Pro Football Network only. No second source found yet."
+  },
+  {
+   "id": "2028-7-NYJ",
+   "season": 2028,
+   "round": 7,
+   "original": "NYJ",
+   "owner": "LAC",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "NYJ",
+     "to": "LAC",
+     "date": "2025-11-04",
+     "detail": "Ja'Sir Taylor trade (conditional)",
+     "source": "Wikipedia: 2028 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2028-7-PHI",
+   "season": 2028,
+   "round": 7,
+   "original": "PHI",
+   "owner": "PHI",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-7-PIT",
+   "season": 2028,
+   "round": 7,
+   "original": "PIT",
+   "owner": "PIT",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-7-SEA",
+   "season": 2028,
+   "round": 7,
+   "original": "SEA",
+   "owner": "NYJ",
+   "status": "confirmed",
+   "history": [
+    {
+     "from": "SEA",
+     "to": "NYJ",
+     "date": "2026-05-27",
+     "detail": "Irvin Charles trade (conditional)",
+     "source": "Wikipedia: 2028 NFL draft"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "2028-7-SF",
+   "season": 2028,
+   "round": 7,
+   "original": "SF",
+   "owner": "SF",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-7-TB",
+   "season": 2028,
+   "round": 7,
+   "original": "TB",
+   "owner": "TB",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-7-TEN",
+   "season": 2028,
+   "round": 7,
+   "original": "TEN",
+   "owner": "TEN",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  },
+  {
+   "id": "2028-7-WAS",
+   "season": 2028,
+   "round": 7,
+   "original": "WAS",
+   "owner": "WAS",
+   "status": "confirmed",
+   "history": [],
+   "note": null
+  }
+ ],
+ "conditions": [
+  {
+   "id": "DAL-GB-2027-R1",
+   "type": "earlier-of",
+   "season": 2027,
+   "round": 1,
+   "originals": [
+    "DAL",
+    "GB"
+   ],
+   "earlierTo": "NYJ",
+   "laterTo": "DAL",
+   "date": "2025-11-04",
+   "detail": "Quinnen Williams trade",
+   "source": "Wikipedia: 2027 NFL draft",
+   "text": "The Jets receive the earlier of the Cowboys' and Packers' 2027 first-round picks. Dallas keeps the other."
+  }
+ ],
+ "openConditions": [
+  {
+   "id": "JAX-NO-6",
+   "season": 2028,
+   "text": "Jacksonville owes New Orleans a conditional 2028 sixth-round pick (Davon Godchaux trade, Nov. 9, 2026). It becomes a 2027 sixth if Jacksonville acquires one by trade or compensatory award.",
+   "source": "Wikipedia: 2028 NFL draft"
+  }
+ ],
+ "forfeited": [],
+ "compensatory": [
+  {
+   "id": "2027-3-C1",
+   "season": 2027,
+   "round": 3,
+   "order": 1,
+   "owner": "PHI",
+   "kind": "compensatory",
+   "status": "projected",
+   "note": null
+  },
+  {
+   "id": "2027-3-C2",
+   "season": 2027,
+   "round": 3,
+   "order": 2,
+   "owner": "CIN",
+   "kind": "compensatory",
+   "status": "projected",
+   "note": null
+  },
+  {
+   "id": "2027-3-C3",
+   "season": 2027,
+   "round": 3,
+   "order": 3,
+   "owner": "SEA",
+   "kind": "special",
+   "status": "projected",
+   "note": "Expected special pick under Resolution JC-2A after Nolan Teasley became Minnesota's general manager. That classification is inferred from its place at the end of the round."
+  },
+  {
+   "id": "2027-4-C1",
+   "season": 2027,
+   "round": 4,
+   "order": 1,
+   "owner": "LAC",
+   "kind": "compensatory",
+   "status": "projected",
+   "note": null
+  },
+  {
+   "id": "2027-4-C2",
+   "season": 2027,
+   "round": 4,
+   "order": 2,
+   "owner": "GB",
+   "kind": "compensatory",
+   "status": "projected",
+   "note": null
+  },
+  {
+   "id": "2027-4-C3",
+   "season": 2027,
+   "round": 4,
+   "order": 3,
+   "owner": "SEA",
+   "kind": "compensatory",
+   "status": "projected",
+   "note": null
+  },
+  {
+   "id": "2027-4-C4",
+   "season": 2027,
+   "round": 4,
+   "order": 4,
+   "owner": "DEN",
+   "kind": "compensatory",
+   "status": "projected",
+   "note": null
+  },
+  {
+   "id": "2027-4-C5",
+   "season": 2027,
+   "round": 4,
+   "order": 5,
+   "owner": "BUF",
+   "kind": "compensatory",
+   "status": "projected",
+   "note": null
+  },
+  {
+   "id": "2027-5-C1",
+   "season": 2027,
+   "round": 5,
+   "order": 1,
+   "owner": "IND",
+   "kind": "compensatory",
+   "status": "projected",
+   "note": null
+  },
+  {
+   "id": "2027-5-C2",
+   "season": 2027,
+   "round": 5,
+   "order": 2,
+   "owner": "JAX",
+   "kind": "compensatory",
+   "status": "projected",
+   "note": null
+  },
+  {
+   "id": "2027-5-C3",
+   "season": 2027,
+   "round": 5,
+   "order": 3,
+   "owner": "NYG",
+   "kind": "compensatory",
+   "status": "projected",
+   "note": null
+  },
+  {
+   "id": "2027-5-C4",
+   "season": 2027,
+   "round": 5,
+   "order": 4,
+   "owner": "GB",
+   "kind": "compensatory",
+   "status": "projected",
+   "note": null
+  },
+  {
+   "id": "2027-5-C5",
+   "season": 2027,
+   "round": 5,
+   "order": 5,
+   "owner": "BAL",
+   "kind": "compensatory",
+   "status": "projected",
+   "note": null
+  },
+  {
+   "id": "2027-5-C6",
+   "season": 2027,
+   "round": 5,
+   "order": 6,
+   "owner": "GB",
+   "kind": "compensatory",
+   "status": "projected",
+   "note": null
+  },
+  {
+   "id": "2027-5-C7",
+   "season": 2027,
+   "round": 5,
+   "order": 7,
+   "owner": "KC",
+   "kind": "compensatory",
+   "status": "projected",
+   "note": null
+  },
+  {
+   "id": "2027-5-C8",
+   "season": 2027,
+   "round": 5,
+   "order": 8,
+   "owner": "SEA",
+   "kind": "compensatory",
+   "status": "projected",
+   "note": null
+  },
+  {
+   "id": "2027-5-C9",
+   "season": 2027,
+   "round": 5,
+   "order": 9,
+   "owner": "SEA",
+   "kind": "compensatory",
+   "status": "projected",
+   "note": null
+  },
+  {
+   "id": "2027-5-C10",
+   "season": 2027,
+   "round": 5,
+   "order": 10,
+   "owner": "BAL",
+   "kind": "compensatory",
+   "status": "projected",
+   "note": null
+  },
+  {
+   "id": "2027-5-C11",
+   "season": 2027,
+   "round": 5,
+   "order": 11,
+   "owner": "MIN",
+   "kind": "compensatory",
+   "status": "projected",
+   "note": null
+  },
+  {
+   "id": "2027-6-C1",
+   "season": 2027,
+   "round": 6,
+   "order": 1,
+   "owner": "NO",
+   "kind": "compensatory",
+   "status": "projected",
+   "note": "Probably Jacksonville's pick, passed on by the conditional Davon Godchaux trade. Over The Cap lists only the owner."
+  },
+  {
+   "id": "2027-6-C2",
+   "season": 2027,
+   "round": 6,
+   "order": 2,
+   "owner": "SEA",
+   "kind": "compensatory",
+   "status": "projected",
+   "note": null
+  },
+  {
+   "id": "2027-6-C3",
+   "season": 2027,
+   "round": 6,
+   "order": 3,
+   "owner": "GB",
+   "kind": "compensatory",
+   "status": "projected",
+   "note": null
+  },
+  {
+   "id": "2027-6-C4",
+   "season": 2027,
+   "round": 6,
+   "order": 4,
+   "owner": "DET",
+   "kind": "compensatory",
+   "status": "projected",
+   "note": null
+  },
+  {
+   "id": "2027-6-C5",
+   "season": 2027,
+   "round": 6,
+   "order": 5,
+   "owner": "ATL",
+   "kind": "compensatory",
+   "status": "projected",
+   "note": null
+  },
+  {
+   "id": "2027-6-C6",
+   "season": 2027,
+   "round": 6,
+   "order": 6,
+   "owner": "BAL",
+   "kind": "compensatory",
+   "status": "projected",
+   "note": null
+  },
+  {
+   "id": "2027-6-C7",
+   "season": 2027,
+   "round": 6,
+   "order": 7,
+   "owner": "JAX",
+   "kind": "compensatory",
+   "status": "projected",
+   "note": null
+  },
+  {
+   "id": "2027-6-C8",
+   "season": 2027,
+   "round": 6,
+   "order": 8,
+   "owner": "IND",
+   "kind": "compensatory",
+   "status": "projected",
+   "note": null
+  },
+  {
+   "id": "2027-6-C9",
+   "season": 2027,
+   "round": 6,
+   "order": 9,
+   "owner": "ATL",
+   "kind": "compensatory",
+   "status": "projected",
+   "note": null
+  },
+  {
+   "id": "2027-7-C1",
+   "season": 2027,
+   "round": 7,
+   "order": 1,
+   "owner": "DET",
+   "kind": "compensatory",
+   "status": "projected",
+   "note": null
+  },
+  {
+   "id": "2027-7-C2",
+   "season": 2027,
+   "round": 7,
+   "order": 2,
+   "owner": "DET",
+   "kind": "compensatory",
+   "status": "projected",
+   "note": null
+  },
+  {
+   "id": "2027-7-C3",
+   "season": 2027,
+   "round": 7,
+   "order": 3,
+   "owner": "MIA",
+   "kind": "compensatory",
+   "status": "projected",
+   "note": null
+  },
+  {
+   "id": "2027-7-C4",
+   "season": 2027,
+   "round": 7,
+   "order": 4,
+   "owner": "KC",
+   "kind": "compensatory",
+   "status": "projected",
+   "note": null
+  },
+  {
+   "id": "2027-7-C5",
+   "season": 2027,
+   "round": 7,
+   "order": 5,
+   "owner": "KC",
+   "kind": "compensatory",
+   "status": "projected",
+   "note": null
+  }
+ ]
+}

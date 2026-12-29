@@ -1,1 +1,95 @@
-# nfl-mock-draft-2027
+# 2027 NFL Mock Draft Simulator
+
+The finished app is `dist/index.html`. Open it in any browser. It needs no server or internet connection.
+
+| Command | What it does |
+| --- | --- |
+| `npm install` | Install the build tools (once) |
+| `npm run build` | Combine everything into `dist/index.html` |
+| `npm test` | Engine and data tests |
+| `npm run test:browser` | Build, then test the app offline, including accessibility scans of every screen (needs Chrome) |
+| `npm run validate-data` | Check every file in `data/` |
+| `npm run update-data` | Download the latest schedule, results, combine numbers, rosters, injuries and player stats, then run `npm run build` |
+
+`data/` holds the data, `src/engine/` the draft rules, `src/ui/` the screens, and `templates/` the CSV templates.
+Data can also be exported and imported in the app under Settings.
+
+## Rules that are easy to get wrong
+- Strength of schedule uses all 17 opponents, including games not yet played.
+- Until the playoffs are over, each playoff game goes to the better record, then the better seed.
+- Net touchdowns, the last tiebreaker before a coin toss, are not in the schedule source. A tie that gets that far is labelled "coin toss (not decided)".
+- Consensus rank is the average over every board. A board that leaves a player out counts as one spot past its last rank.
+- Prospects who announce a return stay in the file with status `returning`, so they drop off the board but can be put back. Use `templates/prospects.csv` to change status, measurements or notes.
+- A college season is left out when the box-score source did not cover all of the team's games. Totals then say "Seasons shown" instead of "Career".
+- Fonts: Barlow, SIL Open Font License.
+
+## Mock draft (Stage 3)
+
+`src/engine/draft.js` holds the draft state and `src/engine/ai.js` decides AI picks. `npm run simulate 200` runs 200 seven-round drafts and reports where the top 32 prospects went.
+
+### How AI teams pick
+Each available prospect gets a score. The highest score is picked.
+- Consensus rank, shifted a little by the team's own opinion, which stays fixed for the whole draft
+- Current need, which drops after the team drafts that position
+- Positional value, scaled by the GM's preference for premium positions
+- Quarterbacks gain value for teams that need one and lose it for teams that do not. A team with a settled young quarterback will not draft one in rounds 1 to 5
+- Athletic test results, scaled by the GM's preference for traits, once results exist
+- No team reaches past about 1.35 times the pick number plus 12 spots, or takes a kicker, punter or long snapper before round 5
+
+## Trades (Stage 4)
+
+`src/engine/trades.js` holds values, AI decisions and offers; `src/engine/roster.js` updates depth charts and needs. `data/trade-charts.json` holds both pick value charts.
+
+- A 2028 pick is valued as a middle pick one round later. A 2028 seventh counts half of the last pick on the chart.
+- Player points come from the app's rating, position, age, pay against the market and years left. Players early in rookie deals lean on draft position.
+- Players without a 2027 contract cannot be traded, because they will be free agents before the draft.
+- In a package, each extra piece counts a little less, very small pieces count much less, and the best piece must be worth at least 30% of the best thing given up.
+- A team never trades its established quarterback or hands back a pick it just traded for.
+- Cap effect is for 2027 and assumes a trade before June 1. Contracts with future option bonuses show "not available", because the data does not separate exercised options from future ones.
+- GM values change how much extra a team wants to move down, move up or deal players.
+
+## How grades work (Stage 5)
+
+`src/engine/grades.js` works everything out from the draft, the board and the real rosters.
+
+**Pick grade:** 60% value, 28% need, 12% positional value.
+- Value compares the pick number with the consensus rank. A pick exactly on schedule scores 75, with a small bonus when few or no higher-ranked players were left.
+- Need uses the team's needs at that moment, after its earlier picks and trades.
+- A second drafted quarterback has all three parts capped, because only one plays.
+- Letters: A+ 94, A 89, A- 85, B+ 81, B 76, B- 72, C+ 68, C 63, C- 58, D 45, F below that.
+
+**Draft score (0 to 100):** value 40%, needs filled 30%, positional value 15%, trades 15%. Early picks count more in value and positional value. With no trades, the other three parts are scaled up.
+
+**Steals and reaches** are sorted by the difference in trade value between the pick and the player's rank, so five spots in round 1 can count more than forty in round 6.
+
+**Accuracy** appears after `templates/draft-results.csv` is filled in and imported in Settings.
+
+Saved drafts live in browser storage (`src/data/history.js`). Finished drafts save themselves; unfinished ones save with "Save and exit", and the open draft is always kept.
+
+## Fantasy Draft (Stage 6)
+
+`src/engine/fantasy.js` runs the draft, `ratings.js` makes the ratings and `fantasy-grades.js` the grades. The draft room, saves and sharing are the same as the real draft.
+
+### Ratings
+- Parts: production, playing time, honors (2023 to 2025), age, and draft position for players with little NFL time. The exact stats and weights are in the app under NFL players, How ratings work.
+- 2026 counts 55%, 2025 counts 30% and 2024 counts 15%.
+- Each position is scaled the same way, so an average regular is 70 and the best are in the 90s.
+- Low confidence: little playing time, all offensive linemen (public stats cover the whole line), and long snappers (no stats, so they stay near average).
+- To change a rating, edit it in the app, or put a number in `rating` in `data/players.json`. An edit in the app wins.
+
+### Rules
+- Snake order. With 53 rounds every team must finish with enough players at every position, including one kicker, punter and long snapper. `rules()` holds the minimums and maximums for any number of rounds.
+- A pick that would make a legal roster impossible is refused, for you and for AI teams.
+- Salary cap: $301.2M, using 2026 cap hits. Players without a known contract are left out, and so are 2027 prospects.
+- Trades: draft slots and drafted players. Both sides must send the same number of items, so late picks are added to even them out. Published pick charts stop at 256 picks, so values use the app's own curve.
+- Score: starting lineup 50%, value 35%, trades 15%.
+
+### Refreshing players
+`npm run update-data` updates teams, injuries and 2026 stats. It does not add newly signed players or change contracts and honors.
+
+## Polish (Stage 7)
+
+- **Window sizes:** made for 1024px and wider. Narrower windows drop the least needed table columns instead of hiding buttons. Below 860px is the unfinished phone layout.
+- **Keyboard:** everything works without a mouse. `src/ui/useKeepFocus.js` moves focus to the nearest control when the one in use goes away, for example after a pick. Mark a preferred target with `data-focus`.
+- **Accessibility:** `tests/browser/access-*.test.mjs` scan every screen and dialog in both themes against WCAG 2.2 AA with axe-core. `walk.mjs` lists the screens, so add new ones there.
+- **Failures:** a screen that cannot be shown offers a way out instead of a blank page. The header says so when browser storage is full or turned off.

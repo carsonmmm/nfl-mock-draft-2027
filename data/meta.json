@@ -1,0 +1,118 @@
+{
+ "schemaVersion": 1,
+ "season": 2026,
+ "draftYear": 2027,
+ "dataAsOf": "2026-12-29",
+ "files": {
+  "teams.json": {
+   "lastUpdated": "2026-12-29",
+   "sources": [
+    {
+     "name": "nflverse team colors",
+     "url": "https://github.com/nflverse/nflverse-pbp"
+    },
+    {
+     "name": "Pro Football Network team needs",
+     "url": "https://www.profootballnetwork.com/nfl-draft-hq/team-draft-hq"
+    },
+    {
+     "name": "Drafttek team pages",
+     "url": "https://www.drafttek.com/"
+    },
+    {
+     "name": "Wikipedia general managers",
+     "url": "https://en.wikipedia.org/wiki/List_of_current_NFL_general_managers"
+    }
+   ],
+   "note": "Needs average two published lists. GM values come from 2017-2026 drafts and trades."
+  },
+  "schedule.json": {
+   "lastUpdated": "2026-12-29",
+   "sources": [
+    {
+     "name": "nflverse schedules",
+     "url": "https://github.com/nflverse/nfldata"
+    }
+   ],
+   "note": "Refreshed by npm run update-data."
+  },
+  "picks.json": {
+   "lastUpdated": "2026-12-29",
+   "sources": [
+    {
+     "name": "Pro Football Network draft order",
+     "url": "https://www.profootballnetwork.com/nfl-draft-hq/draft-order"
+    },
+    {
+     "name": "Over The Cap draft page",
+     "url": "https://overthecap.com/draft"
+    },
+    {
+     "name": "Wikipedia 2027 NFL draft",
+     "url": "https://en.wikipedia.org/wiki/2027_NFL_draft"
+    },
+    {
+     "name": "Wikipedia 2028 NFL draft",
+     "url": "https://en.wikipedia.org/wiki/2028_NFL_draft"
+    }
+   ],
+   "note": "Spotrac blocks automated access, so it was not used."
+  },
+  "prospects.json": {
+   "lastUpdated": "2026-12-29",
+   "sources": [
+    {
+     "name": "Pro Football Network big board",
+     "url": "https://www.profootballnetwork.com/nfl-draft-hq/big-board"
+    },
+    {
+     "name": "Pro Football Network industry consensus",
+     "url": "https://www.profootballnetwork.com/nfl-draft-hq/industry-consensus-big-board"
+    },
+    {
+     "name": "Pro Football Network declaration tracker",
+     "url": "https://www.profootballnetwork.com/nfl-draft-hq/draft-declarations"
+    },
+    {
+     "name": "Drafttek big board",
+     "url": "https://www.drafttek.com/2027-NFL-Draft-Big-Board/Top-NFL-Draft-Prospects-2027-Page-1.asp"
+    },
+    {
+     "name": "ESPN rosters via SportsDataverse",
+     "url": "https://github.com/sportsdataverse/sportsdataverse-data"
+    },
+    {
+     "name": "ESPN box scores via SportsDataverse",
+     "url": "https://github.com/sportsdataverse/sportsdataverse-data"
+    },
+    {
+     "name": "Wikipedia (birth dates)",
+     "url": "https://en.wikipedia.org/"
+    }
+   ],
+   "note": "Stats run through late December 2026. Combine results are added by npm run update-data once published."
+  },
+  "players.json": {
+   "lastUpdated": "2026-12-29",
+   "sources": [
+    {
+     "name": "nflverse rosters, stats, snap counts and injuries",
+     "url": "https://github.com/nflverse/nflverse-data"
+    },
+    {
+     "name": "Pro Football Reference advanced stats via nflverse",
+     "url": "https://github.com/nflverse/nflverse-data"
+    },
+    {
+     "name": "Over The Cap contracts via nflverse",
+     "url": "https://overthecap.com/"
+    },
+    {
+     "name": "Wikipedia All-Pro teams and Pro Bowl rosters, 2023 to 2025",
+     "url": "https://en.wikipedia.org/wiki/2025_All-Pro_Team"
+    }
+   ],
+   "note": "Ratings are calculated by the app. Teams, injuries and 2026 stats are refreshed by npm run update-data."
+  }
+ }
+}
