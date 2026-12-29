@@ -1,5 +1,7 @@
 # 2027 NFL Mock Draft Simulator
 
+**Play it:** https://carsonmmm.github.io/nfl-mock-draft-2027/
+
 The finished app is `dist/index.html`. Open it in any browser. It needs no server or internet connection.
 
 | Command | What it does |
@@ -13,6 +15,8 @@ The finished app is `dist/index.html`. Open it in any browser. It needs no serve
 
 `data/` holds the data, `src/engine/` the draft rules, `src/ui/` the screens, and `templates/` the CSV templates.
 Data can also be exported and imported in the app under Settings.
+
+Every push to `main` is tested, built and published to the web page by `.github/workflows/pages.yml`.
 
 ## Rules that are easy to get wrong
 - Strength of schedule uses all 17 opponents, including games not yet played.
