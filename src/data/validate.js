@@ -1,5 +1,5 @@
 // Shared by `npm run validate-data` and the Settings import screen.
-import { POSITIONS } from '../engine/board.js';
+import { currentBoards, POSITIONS } from '../engine/board.js';
 import { MEASUREMENTS, STATUSES, TYPES } from './measurements.js';
 
 const CLASSES = ['SR', 'RSR', 'JR', 'RJR', 'RSO'];
@@ -88,6 +88,8 @@ const checks = {
     if (!d.prospects.length) return warn('no prospects');
     const size = new Map(d.boards.map((b) => [b.id, b.size])), known = new Set(d.sources.map((s) => s.id));
     const ok = (s) => known.has(s) || /^https?:/.test(s);
+    const now = currentBoards(d);
+    for (const b of d.boards) if (!now.includes(b)) warn(`board ${b.name} is more than a month old or has no date, so it is not counted`);
     const ids = new Set(), used = new Set();
     for (const p of d.prospects) {
       const bad = (m) => err(`${p.name ?? p.id}: ${m}`);

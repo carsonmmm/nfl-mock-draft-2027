@@ -27,6 +27,10 @@ export function TeamPanel({ app, id, onTeam, byId, onOpen }) {
         <ul class="needs">{top.map((p) => (
           <li key={p}><strong>{p}</strong><span class="bar" aria-hidden="true"><i style={{ width: needs[p] * 10 + '%' }} /></span><span>{level(needs[p])}</span></li>
         ))}</ul>
+        {team.needsWhy && <details class="why"><summary>Why these needs</summary>
+          <p class="sub">Before the draft, from current rosters and needs lists from the last month.</p>
+          <dl>{POSITIONS.filter((p) => team.needs[p] >= 5 && team.needsWhy[p]).sort((a, b) => team.needs[b] - team.needs[a]).map((p) => <div key={p}><dt>{p}</dt><dd>{team.needsWhy[p]}.</dd></div>)}</dl>
+        </details>}
       </section>
       <section><h2>Picks made</h2>
         {made.length ? <ul class="plain">{made.map(({ s, p }) => <li key={s.id}><span class="num">{s.overall}</span><button class="link" onClick={() => onOpen(p.id)}>{p.name}</button><small>{p.position}, {p.school}</small></li>)}</ul> : <p class="sub">None yet.</p>}

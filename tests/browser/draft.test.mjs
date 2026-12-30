@@ -124,6 +124,9 @@ test('team panel shows needs and depth chart, and GM values can be edited', asyn
   await begin(page);
   const side = page.locator('.dr-side');
   assert.match(await side.innerText(), /Geno Smith[\s\S]*Darren Mougey/);
+  await side.getByText('Why these needs').click();
+  assert.match(await side.locator('.why').innerText(), /QB\s+Listed by CBS Sports and Drafttek\. Geno Smith/);
+  await shot(page, 'why');
   await side.getByLabel('Drafting quarterbacks early').fill('9');
   await side.getByLabel('Team', { exact: true }).selectOption({ label: 'Miami Dolphins' });
   assert.match(await side.innerText(), /Jon-Eric Sullivan/);

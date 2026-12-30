@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'preact/hooks';
-import { compareBy, matches, POSITIONS } from '../engine/board.js';
+import { compareBy, currentBoards, matches, POSITIONS } from '../engine/board.js';
 import { STATUSES } from '../data/measurements.js';
 import { ProspectProfile } from './ProspectProfile.jsx';
 import { useRows } from './useRows.js';
@@ -38,7 +38,7 @@ export function BoardScreen({ app }) {
     <div class="bb">
       <div class="board-head">
         <h1>Big board</h1>
-        <p class="sub">{live} draft-eligible prospects, ranked by the average of {data.prospects.boards.length} public boards.</p>
+        <p class="sub">{live} draft-eligible prospects, ranked by the average of {currentBoards(data.prospects).length} public boards. Boards more than a month old are left out.</p>
       </div>
       <div class="controls filters">
         <label class="field grow">Search<input type="search" placeholder="Name or school" value={query} onInput={(e) => setQuery(e.currentTarget.value)} /></label>

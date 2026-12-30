@@ -11,7 +11,7 @@ The finished app is `dist/index.html`. Open it in any browser. It needs no serve
 | `npm test` | Engine and data tests |
 | `npm run test:browser` | Build, then test the app offline, including accessibility scans of every screen (needs Chrome) |
 | `npm run validate-data` | Check every file in `data/` |
-| `npm run update-data` | Download the latest schedule, results, combine numbers, rosters, injuries and player stats, then run `npm run build` |
+| `npm run update-data` | Download the latest schedule, results, combine numbers, rosters, injuries and player stats, recalculate team needs, then run `npm run build` |
 
 `data/` holds the data, `src/engine/` the draft rules, `src/ui/` the screens, and `templates/` the CSV templates.
 Data can also be exported and imported in the app under Settings.
@@ -22,7 +22,8 @@ Every push to `main` is tested, built and published to the web page by `.github/
 - Strength of schedule uses all 17 opponents, including games not yet played.
 - Until the playoffs are over, each playoff game goes to the better record, then the better seed.
 - Net touchdowns, the last tiebreaker before a coin toss, are not in the schedule source. A tie that gets that far is labelled "coin toss (not decided)".
-- Consensus rank is the average over every board. A board that leaves a player out counts as one spot past its last rank.
+- Only boards updated within a month of the file's `lastUpdated` date count. Older or undated boards are ignored, and `npm run validate-data` names them.
+- Consensus rank is the average over every board that counts. A board that leaves a player out counts as one spot past its last rank.
 - Prospects who announce a return stay in the file with status `returning`, so they drop off the board but can be put back. Use `templates/prospects.csv` to change status, measurements or notes.
 - A college season is left out when the box-score source did not cover all of the team's games. Totals then say "Seasons shown" instead of "Career".
 - Fonts: Barlow, SIL Open Font License.
@@ -34,7 +35,7 @@ Every push to `main` is tested, built and published to the web page by `.github/
 ### How AI teams pick
 Each available prospect gets a score. The highest score is picked.
 - Consensus rank, shifted a little by the team's own opinion, which stays fixed for the whole draft
-- Current need, which drops after the team drafts that position
+- Current need, which drops after the team drafts that position. Needs come from the dated lists in `data/sources/needs.json` (65%) and the current roster (35%): starter ratings, ending contracts and age. Lists more than a month old are ignored. `npm run update-data` recalculates them, and the team panel shows the reason for each
 - Positional value, scaled by the GM's preference for premium positions
 - Quarterbacks gain value for teams that need one and lose it for teams that do not. A team with a settled young quarterback will not draft one in rounds 1 to 5
 - Athletic test results, scaled by the GM's preference for traits, once results exist

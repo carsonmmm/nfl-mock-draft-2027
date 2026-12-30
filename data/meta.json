@@ -2,18 +2,18 @@
  "schemaVersion": 1,
  "season": 2026,
  "draftYear": 2027,
- "dataAsOf": "2026-12-29",
+ "dataAsOf": "2026-12-30",
  "files": {
   "teams.json": {
-   "lastUpdated": "2026-12-29",
+   "lastUpdated": "2026-12-30",
    "sources": [
     {
      "name": "nflverse team colors",
      "url": "https://github.com/nflverse/nflverse-pbp"
     },
     {
-     "name": "Pro Football Network team needs",
-     "url": "https://www.profootballnetwork.com/nfl-draft-hq/team-draft-hq"
+     "name": "CBS Sports team needs, December 29, 2026",
+     "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-after-week-16-dolphins-top-overall-pick/"
     },
     {
      "name": "Drafttek team pages",
@@ -24,10 +24,10 @@
      "url": "https://en.wikipedia.org/wiki/List_of_current_NFL_general_managers"
     }
    ],
-   "note": "Needs average two published lists. GM values come from 2017-2026 drafts and trades."
+   "note": "Needs combine two lists from the last week of December 2026 with current rosters: starter ratings, ending contracts and age. GM values come from 2017-2026 drafts and trades."
   },
   "schedule.json": {
-   "lastUpdated": "2026-12-29",
+   "lastUpdated": "2026-12-30",
    "sources": [
     {
      "name": "nflverse schedules",
@@ -59,7 +59,7 @@
    "note": "Spotrac blocks automated access, so it was not used."
   },
   "prospects.json": {
-   "lastUpdated": "2026-12-29",
+   "lastUpdated": "2026-12-30",
    "sources": [
     {
      "name": "Pro Football Network big board",
@@ -72,6 +72,14 @@
     {
      "name": "Pro Football Network declaration tracker",
      "url": "https://www.profootballnetwork.com/nfl-draft-hq/draft-declarations"
+    },
+    {
+     "name": "CBS Sports top 200, December 9, 2026",
+     "url": "https://www.cbssports.com/nfl/draft/news/mike-renner-2027-nfl-draft-big-board-top-200-prospects-bowl-season/"
+    },
+    {
+     "name": "Draft Countdown top 175, December 27, 2026",
+     "url": "https://www.draftcountdown.com/rankings/2027-nfl-draft-big-board-top-175-prospect-rankings-updated/"
     },
     {
      "name": "Drafttek big board",
@@ -90,10 +98,10 @@
      "url": "https://en.wikipedia.org/"
     }
    ],
-   "note": "Stats run through late December 2026. Combine results are added by npm run update-data once published."
+   "note": "Only boards updated in the last month count. Stats run through late December 2026. Combine results are added by npm run update-data once published."
   },
   "players.json": {
-   "lastUpdated": "2026-12-29",
+   "lastUpdated": "2026-12-30",
    "sources": [
     {
      "name": "nflverse rosters, stats, snap counts and injuries",

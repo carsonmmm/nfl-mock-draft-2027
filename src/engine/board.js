@@ -16,14 +16,25 @@ export function ageOn(birthDate, day) {
   return ty - y - (tm < m || (tm === m && td < d) ? 1 : 0);
 }
 
+const DAYS = 31;
+/** True when an item ({ date } or, if only a lower limit is known, { after }) is at most a month older than `day`. */
+export const recent = (x, day) => { const d = x.date ?? x.after; return d != null && (Date.parse(day) - Date.parse(d)) / 864e5 <= DAYS; };
+
+/** Boards that still describe today's class. Files made before boards had dates keep working with all of theirs. */
+export function currentBoards(file) {
+  const now = file.boards.filter((b) => recent(b, file.lastUpdated));
+  return now.length ? now : file.boards;
+}
+
 /**
  * Consensus score: the average rank over all boards. A board that leaves a player out counts as one spot past its
  * last rank, or his own average if that is worse, so a single high rank cannot carry a player on its own.
  */
 export function buildBoard(file, roundEnds = [32, 64, 96, 128, 160, 192, 224]) {
-  const list = file.prospects.map((p) => {
-    const ranks = Object.values(p.ranks), mean = ranks.reduce((a, b) => a + b, 0) / ranks.length;
-    const score = file.boards.reduce((sum, b) => sum + (p.ranks[b.id] ?? Math.max(b.size + 1, mean)), 0) / file.boards.length;
+  const boards = currentBoards(file), use = new Set(boards.map((b) => b.id));
+  const list = file.prospects.filter((p) => Object.keys(p.ranks).some((b) => use.has(b))).map((p) => {
+    const ranks = Object.keys(p.ranks).filter((b) => use.has(b)).map((b) => p.ranks[b]), mean = ranks.reduce((a, b) => a + b, 0) / ranks.length;
+    const score = boards.reduce((sum, b) => sum + (p.ranks[b.id] ?? Math.max(b.size + 1, mean)), 0) / boards.length;
     return { ...p, score, high: Math.min(...ranks), low: Math.max(...ranks), boardCount: ranks.length, rank: null, positionRank: null, round: null };
   });
   const back = (p) => p.status === 'returning';

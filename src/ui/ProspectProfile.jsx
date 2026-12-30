@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'preact/hooks';
-import { ageOn } from '../engine/board.js';
+import { ageOn, currentBoards } from '../engine/board.js';
 import { careerTotals, statColumns } from '../engine/college-stats.js';
 import { MEASUREMENTS, STATUSES, TYPES } from '../data/measurements.js';
 import { CLASS, date, feet, plural, roundText } from './format.js';
@@ -38,7 +38,7 @@ function Stats({ p }) {
 
 export function ProspectProfile({ p, app, onClose, onPrev, onNext, actions }) {
   const ref = useRef(null);
-  const { boards, sources } = app.data.prospects;
+  const { sources } = app.data.prospects, boards = currentBoards(app.data.prospects);
   const today = app.data.meta.dataAsOf;
   useEffect(() => {
     const dialog = ref.current, root = document.documentElement;
@@ -102,7 +102,7 @@ export function ProspectProfile({ p, app, onClose, onPrev, onNext, actions }) {
           <h3>Board ranks</h3>
           <p>Ranked by {plural(p.boardCount, 'board')}, from {p.high} to {p.low}.</p>
           <dl class="lines">
-            {boards.map((b) => <div key={b.id}><dt>{b.name}{b.via && <small> via PFN</small>}</dt><dd>{p.ranks[b.id] ?? <span class="none">Not in its top {b.size}</span>}</dd></div>)}
+            {boards.map((b) => <div key={b.id}><dt>{b.name} {b.date ? <small>{date(b.date)}</small> : b.after && <small>after {date(b.after)}</small>}</dt><dd>{p.ranks[b.id] ?? <span class="none">Not in its top {b.size}</span>}</dd></div>)}
           </dl>
         </section>
 

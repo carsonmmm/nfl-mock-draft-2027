@@ -4,6 +4,8 @@ import { parseCsv } from '../src/data/csv.js';
 import { scheduleFromGames } from '../src/data/nflverse.js';
 import { refreshPlayers } from '../src/data/player-stats.js';
 import { validateFile } from '../src/data/validate.js';
+import { currentBoards } from '../src/engine/board.js';
+import { buildNeeds } from './build-needs.mjs';
 import { applyCombine } from '../src/data/templates.js';
 
 const URL_COMBINE = 'https://github.com/nflverse/nflverse-data/releases/download/combine/combine.csv';
@@ -47,4 +49,12 @@ if (i < 0) {
   write('meta.json', meta);
   console.log(`players.json updated: ${r.updated} players with ${year} stats, ${r.moved} changed teams. Injuries as of week ${r.data.injuryWeek}. No longer listed: ${r.missing.join(', ') || 'none'}.`);
 }
-console.log('Not refreshed automatically: teams, picks, board ranks, prospect status, contracts, honors and newly signed players. Edit those by hand or import them in Settings.');
+if (i < 0) {
+  const n = buildNeeds(today), boards = currentBoards({ ...read('prospects.json'), lastUpdated: today });
+  meta.files['teams.json'].lastUpdated = today;
+  write('meta.json', meta);
+  console.log(`teams.json updated: needs from current rosters and ${n.lists.map((l) => l.name).join(', ') || 'no published list'}.${n.ignored.length ? ` More than a month old, so ignored: ${n.ignored.map((l) => l.name).join(', ')}. Add newer lists in data/sources/needs.json.` : ''}`);
+  const old = read('prospects.json').boards.filter((b) => !boards.some((x) => x.id === b.id));
+  if (old.length) console.log(`These prospect boards are more than a month old and need new ranks: ${old.map((b) => b.name).join(', ')}.`);
+}
+console.log('Not refreshed automatically: general managers, depth charts, published needs lists, picks, board ranks, prospect status, contracts, honors and newly signed players. Edit those by hand or import them in Settings.');
