@@ -1,4 +1,4 @@
-// Opens dist/index.html from disk with the network off. Run `npm run build` first.
+// Opens the app from disk with the network off.
 import test, { after, before } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, writeFileSync, mkdtempSync } from 'node:fs';

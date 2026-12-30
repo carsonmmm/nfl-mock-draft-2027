@@ -1,12 +1,12 @@
 // Guards against old projections: only recent boards, recent needs lists and 2026 results may feed the app.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { load as open } from './helpers.mjs';
 import { buildBoard, currentBoards } from '../src/engine/board.js';
 import { teamNeeds, evidence, currentLists } from '../src/engine/needs.js';
 import { validateFile } from '../src/data/validate.js';
 
-const load = (f) => JSON.parse(readFileSync(new URL('../data/' + f, import.meta.url)));
+const load = (f) => open('data/' + f);
 const prospects = load('prospects.json'), teamFile = load('teams.json'), teams = teamFile.teams, players = load('players.json').players, lists = load('sources/needs.json');
 const file = (boards, list) => ({ lastUpdated: '2026-12-30', boards, prospects: list.map(([name, ranks]) => ({ id: name, name, position: 'WR', status: 'eligible', ranks })) });
 const starter = (x) => ({ id: x.id ?? 'a', name: 'Al Test', team: 'AAA', position: 'QB', birthDate: '1998-01-01', exp: 5, pick: 100, contract: { through: 2029 }, ...x });

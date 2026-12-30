@@ -8,15 +8,22 @@ The finished app is `dist/index.html`. Open it in any browser. It needs no serve
 | --- | --- |
 | `npm install` | Install the build tools (once) |
 | `npm run build` | Combine everything into `dist/index.html` |
-| `npm test` | Engine and data tests |
+| `npm test` | Engine tests on frozen data in `tests/fixtures/data/`, plus full drafts on the current data (`live.test.mjs`) |
 | `npm run test:browser` | Build, then test the app offline, including accessibility scans of every screen (needs Chrome) |
 | `npm run validate-data` | Check every file in `data/` |
-| `npm run update-data` | Download the latest schedule, results, combine numbers, rosters, injuries and player stats, recalculate team needs, then run `npm run build` |
+| `npm run update-data` | Download the latest schedule, results, combine numbers, rosters, injuries, player stats, contracts and depth charts, and recalculate team needs. Then run `npm run build` |
 
 `data/` holds the data, `src/engine/` the draft rules, `src/ui/` the screens, and `templates/` the CSV templates.
 Data can also be exported and imported in the app under Settings.
 
 Every push to `main` is tested, built and published to the web page by `.github/workflows/pages.yml`.
+
+### Automatic refresh
+`.github/workflows/refresh-data.yml` runs `npm run update-data` every day at 11:23 UTC. If anything changed, it checks the files, runs all tests, plays full drafts on the new data, opens the finished page in Chrome, then saves and publishes it. If any step fails, nothing is saved and the web page stays as it was.
+
+- To run it now: **Actions > Refresh data > Run workflow**. The run's summary lists what changed.
+- To pause it: open the same page, then **... > Disable workflow**.
+- Still by hand: prospect boards and status, published needs lists, pick trades, general managers, honors and newly signed players. The summary says when a board or needs list is more than a month old.
 
 ## Rules that are easy to get wrong
 - Strength of schedule uses all 17 opponents, including games not yet played.
@@ -90,7 +97,7 @@ Saved drafts live in browser storage (`src/data/history.js`). Finished drafts sa
 - Score: starting lineup 50%, value 35%, trades 15%.
 
 ### Refreshing players
-`npm run update-data` updates teams, injuries and 2026 stats. It does not add newly signed players or change contracts and honors.
+`npm run update-data` updates teams, injuries, 2026 stats and contracts. It does not add newly signed players or change honors.
 
 ## Polish (Stage 7)
 
