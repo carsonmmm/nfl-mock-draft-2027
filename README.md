@@ -38,6 +38,14 @@ Every push to `main` is tested, built and published to the web page by `.github/
 - A college season is left out when the box-score source did not cover all of the team's games. Totals then say "Seasons shown" instead of "Career".
 - Fonts: Barlow, SIL Open Font License.
 
+## Draft odds
+
+`src/engine/odds.js` plays out the rest of the season 2,000 times in the browser. Each run uses the same order, tiebreaker and pick ownership rules as the Draft order screen, and keeps any winners chosen there.
+- Team strength is points better than average this season, adjusted for opponents. Wins by more than 17 count as 17, and every team is pulled a little toward average.
+- Playing at home is worth 1.8 points. Results land about 12 points either side of the expected margin.
+- These settings were fitted on the last three weeks and playoffs of 2010 to 2025. Checked on 2020 to 2025, chances shown as 50% happened 52% of the time, 70% happened 74%, and 93% happened 93%.
+- Injuries, rested starters and betting lines are not included. Ties are not simulated.
+
 ## Mock draft (Stage 3)
 
 `src/engine/draft.js` holds the draft state and `src/engine/ai.js` decides AI picks. `npm run simulate 200` runs 200 seven-round drafts and reports where the top 32 prospects went.

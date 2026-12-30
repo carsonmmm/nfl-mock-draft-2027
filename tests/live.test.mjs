@@ -11,6 +11,7 @@ import { advance } from '../src/engine/ai.js';
 import { applyRatings, ratePlayers } from '../src/engine/ratings.js';
 import { buildPool, complete, createFantasy, rosters, rules } from '../src/engine/fantasy.js';
 import { playerCode } from '../src/data/share-link.js';
+import { createOdds } from '../src/engine/odds.js';
 import { currentLists, teamNeeds } from '../src/engine/needs.js';
 
 const load = (f) => JSON.parse(readFileSync(new URL(`../data/${f}.json`, import.meta.url), 'utf8'));
@@ -51,4 +52,9 @@ test('every player has his own code for share links', () => {
   const ids = [...players.map((p) => p.id), ...files.prospects.prospects.map((p) => p.id)], own = files.prospects.prospects.map((p) => p.id);
   assert.equal(new Set(ids.map((id) => playerCode(id, 30))).size, ids.length);
   assert.equal(new Set(own.map((id) => playerCode(id, 24))).size, own.length);
+});
+
+test('draft odds can be worked out from the current results', () => {
+  const { byPick } = createOdds({ teams, games: files.schedule.games, picks: files.picks, season: draftYear }).step(50).read();
+  assert.ok(Math.abs(byPick.reduce((t, p) => t + p.top5, 0) - 5) < 1e-9);
 });

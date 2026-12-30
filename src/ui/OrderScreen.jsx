@@ -2,6 +2,7 @@ import { Fragment } from 'preact';
 import { useMemo, useState } from 'preact/hooks';
 import { OrderEditor } from './OrderEditor.jsx';
 import { PickDetails, Segmented, TeamMark } from './parts.jsx';
+import { Odds } from './Odds.jsx';
 import { pct3, record } from './format.js';
 
 const RANGE = { 'Missed playoffs': '1–18', 'Wild card loser': '19–24', 'Divisional loser': '25–28', 'Conference championship loser': '29–30' };
@@ -54,10 +55,12 @@ export function OrderScreen({ app }) {
   const { order, current, slots, teamById, settings, setSettings, scenario } = app;
   const [round, setRound] = useState(1);
   const [open, setOpen] = useState(null);
+  const [view, setView] = useState('now');
   const [pane, setPane] = useState('order');
   const info = useMemo(() => new Map(order.first.map((x) => [x.team, x])), [order]);
   const shown = slots.filter((s) => s.round === round);
   const edited = Object.keys(scenario.games).length + Object.keys(scenario.playoffs).length > 0;
+  const canPlay = order.status !== 'final', odds = canPlay && view === 'odds';
   let heading = null;
 
   return (
@@ -68,8 +71,10 @@ export function OrderScreen({ app }) {
       <section class="board" aria-labelledby="order-h">
         <div class="board-head">
           <h1 id="order-h">Draft order <span class="tag">{order.status === 'final' ? 'Final' : 'Projected'}</span></h1>
-          <p class="sub">{edited ? 'Based on results so far plus the winners you chose.' : order.status === 'final' ? 'Based on final results.' : 'If the season ended today. Playoff games go to the team with the better record.'}</p>
+          <p class="sub">{odds ? `The rest of the season, simulated 2,000 times${edited ? ' with the winners you chose' : ''}.` : edited ? 'Based on results so far plus the winners you chose.' : order.status === 'final' ? 'Based on final results.' : 'If the season ended today. Playoff games go to the team with the better record.'}</p>
         </div>
+        {canPlay && <div class="controls"><Segmented label="Show" value={view} onChange={setView} options={[['now', 'Current order'], ['odds', 'Odds']]} /></div>}
+        {odds ? <Odds app={app} /> : <>
         <div class="controls">
           <Segmented label="Round" value={round} onChange={(r) => { setRound(r); setOpen(null); }} options={[1, 2, 3, 4, 5, 6, 7].map((r) => [r, r === 1 ? 'Round 1' : r])} />
           <label class="check"><input type="checkbox" checked={settings.comp} onChange={(e) => setSettings({ ...settings, comp: e.currentTarget.checked })} /> Compensatory picks</label>
@@ -91,6 +96,7 @@ export function OrderScreen({ app }) {
           })}
         </ol>
         <p class="foot">Sched. is strength of schedule: the combined winning percentage of all 17 opponents. When records match, the easier schedule picks first.</p>
+        </>}
       </section>
       <OrderEditor app={app} />
     </div>

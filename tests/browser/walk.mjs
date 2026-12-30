@@ -3,6 +3,7 @@ export async function walkMain(page, visit) {
   const nav = (n) => page.getByRole('button', { name: n, exact: true }).click(), esc = () => page.keyboard.press('Escape');
   await visit('order');
   await page.locator('.row-main').first().click(); await visit('order-open');
+  await page.getByRole('button', { name: 'Odds', exact: true }).click(); await page.locator(".odds[aria-busy='false']").waitFor(); await visit('odds');
   await nav('Big board'); await visit('board'); await page.locator('.p-row').first().click(); await visit('prospect'); await esc();
   await nav('NFL players'); await visit('players'); await page.locator('.p-row').nth(1).click(); await visit('player'); await esc();
   await page.getByRole('button', { name: 'How ratings work' }).click(); await visit('formula'); await esc();

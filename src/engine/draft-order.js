@@ -5,7 +5,7 @@ const ROUND_NAMES = { WC: 'Wild card', DIV: 'Divisional', CON: 'Conference champ
 export const matchKey = (round, a, b) => `${round}:${[a, b].sort().join('-')}`;
 
 /** Build the bracket. Winners come from real results, then editor picks, then the better record (better seed if level). */
-function playBracket(table, seeds, games, picks) {
+function playBracket(table, seeds, games, picks, decide) {
   const bracket = [];
   const seedOf = new Map(Object.values(seeds).flatMap((s) => s.map((id, i) => [id, i + 1])));
   const actual = new Map(games.filter((g) => g.type !== 'REG' && isPlayed(g)).map((g) => [matchKey(g.type, g.home, g.away), winnerOf(g)]));
@@ -18,7 +18,7 @@ function playBracket(table, seeds, games, picks) {
     if (Math.abs(h.pct - a.pct) > EPS) favorite = h.pct > a.pct ? home : away;
     else if (round !== 'SB') favorite = home;
     else favorite = selectsFirst([h, a]).club.id === home ? away : home;
-    const winner = real ?? picked ?? favorite;
+    const winner = real ?? picked ?? decide?.(round, home, away) ?? favorite;
     bracket.push({
       key, round, roundName: ROUND_NAMES[round], conference, home, away, homeSeed: seedOf.get(home), awaySeed: seedOf.get(away),
       winner, loser: winner === home ? away : home, source: real ? 'result' : picked ? 'pick' : 'projected',
@@ -57,12 +57,13 @@ function orderGroup(clubs) {
 
 /**
  * Selection order by original team for all seven rounds.
+ * `decide(round, home, away)` can name the winner of playoff games that have no result or pick yet.
  * status is 'final' only when the Super Bowl has a real result.
  */
-export function computeDraftOrder({ teams, games, playoffPicks = {}, sos = 'full' }) {
+export function computeDraftOrder({ teams, games, playoffPicks = {}, sos = 'full', decide = null }) {
   const table = buildTable(teams, games, { sos });
   const seeds = { AFC: playoffSeeds(table, 'AFC'), NFC: playoffSeeds(table, 'NFC') };
-  const bracket = playBracket(table, seeds, games, playoffPicks);
+  const bracket = playBracket(table, seeds, games, playoffPicks, decide);
   const inPlayoffs = new Set([...seeds.AFC, ...seeds.NFC]);
   const lost = (r) => bracket.filter((m) => m.round === r).map((m) => m.loser);
   const superBowl = bracket.at(-1);

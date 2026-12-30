@@ -81,6 +81,12 @@ main { max-width: 1280px; margin: 0 auto; padding: 28px 24px 64px; }
 .stat { text-align: right; font-variant-numeric: tabular-nums; } .row .sos { color: var(--muted); }
 .move { font-size: 0.875rem; font-weight: 600; font-variant-numeric: tabular-nums; } .move.up { color: var(--up); } .move.down { color: var(--down); }
 .foot { margin-top: 14px; max-width: 65ch; }
+.odds { width: 100%; border-collapse: separate; border-spacing: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; font-variant-numeric: tabular-nums; transition: opacity 0.15s; }
+.odds[aria-busy='true'] { opacity: 0.6; }
+.odds th, .odds td { padding: 7px 10px; text-align: right; font-weight: 400; } .odds tbody tr + tr > * { border-top: 1px solid var(--line); }
+.odds thead th { color: var(--muted); font-size: 0.875rem; border-bottom: 1px solid var(--line); } .odds th:first-child { text-align: left; padding-left: 14px; }
+.odds tbody th > div { display: flex; align-items: center; gap: 10px; min-height: 32px; } .odds tbody small { color: var(--muted); font-size: 0.875rem; } .odds .name { font-weight: 600; }
+.odds .p { background: color-mix(in srgb, var(--accent) calc(var(--p) * 22%), transparent); } .odds .none { color: var(--muted); }
 
 .details { padding: 4px 14px 14px 80px; font-size: 0.9375rem; display: grid; gap: 8px; max-width: 75ch; }
 .details.tie { padding-top: 0; display: block; color: var(--muted); }
