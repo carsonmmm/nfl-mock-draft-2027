@@ -100,7 +100,7 @@ export function ProspectProfile({ p, app, onClose, onPrev, onNext, actions }) {
 
         <section>
           <h3>Board ranks</h3>
-          <p>Ranked by {plural(p.boardCount, 'board')}, from {p.high} to {p.low}.</p>
+          <p>{p.boardCount ? `Ranked by ${plural(p.boardCount, 'board')}, from ${p.high} to ${p.low}.` : 'Not ranked by any current board.'}</p>
           <dl class="lines">
             {boards.map((b) => <div key={b.id}><dt>{b.name} {b.date ? <small>{date(b.date)}</small> : b.after && <small>after {date(b.after)}</small>}</dt><dd>{p.ranks[b.id] ?? <span class="none">Not in its top {b.size}</span>}</dd></div>)}
           </dl>

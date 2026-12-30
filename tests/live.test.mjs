@@ -10,6 +10,7 @@ import { createDraft, futurePicks } from '../src/engine/draft.js';
 import { advance } from '../src/engine/ai.js';
 import { applyRatings, ratePlayers } from '../src/engine/ratings.js';
 import { buildPool, complete, createFantasy, rosters, rules } from '../src/engine/fantasy.js';
+import { playerCode } from '../src/data/share-link.js';
 import { currentLists, teamNeeds } from '../src/engine/needs.js';
 
 const load = (f) => JSON.parse(readFileSync(new URL(`../data/${f}.json`, import.meta.url), 'utf8'));
@@ -44,4 +45,10 @@ test('full fantasy drafts on the current data end with legal rosters', () => {
     assert.equal(new Set(d.picks.map((p) => p.prospect)).size, 53 * 32);
     for (const t of teams) for (const pos in need) assert.ok(all.get(t.id).by[pos] >= need[pos] && all.get(t.id).by[pos] <= max[pos], `${t.id} ${pos}`);
   }
+});
+
+test('every player has his own code for share links', () => {
+  const ids = [...players.map((p) => p.id), ...files.prospects.prospects.map((p) => p.id)], own = files.prospects.prospects.map((p) => p.id);
+  assert.equal(new Set(ids.map((id) => playerCode(id, 30))).size, ids.length);
+  assert.equal(new Set(own.map((id) => playerCode(id, 24))).size, own.length);
 });

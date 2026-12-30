@@ -9,7 +9,7 @@ export function assetText(a, d, playerById, teamById) {
   return pickText(s) + (!s.overall && s.original !== s.owner && teamById ? ` (originally ${teamById.get(s.original).nickname})` : '');
 }
 
-export function TradeLog({ draft, ctx, teamById, byId }) {
+export function TradeLog({ draft, ctx, teamById, byId, who = 'You' }) {
   const total = (list) => list.reduce((n, a) => n + assetValue(a, draft, ctx), 0), chart = ctx.charts.find((c) => c.id === draft.config.chart);
   if (!draft.trades.length) return <p class="log-empty sub">No trades yet.</p>;
   return (
@@ -22,7 +22,7 @@ export function TradeLog({ draft, ctx, teamById, byId }) {
         return (
           <li key={i}><p class="sub">{t.at ? `Before pick ${t.at + 1}` : 'Before the draft'}{target && `. ${teamById.get(t.a).nickname} moved up for ${target.name}, ${target.position}`}</p>
             <div class="two-col"><List team={x} items={into} /><List team={y} items={out} /></div>
-            {me && <p>You gave {Math.round(total(out))} points and got {Math.round(total(into))}: <strong>{diff === 0 ? 'even' : diff > 0 ? `${diff} gained` : `${-diff} lost`}</strong>.</p>}
+            {me && <p>{who} gave {Math.round(total(out))} points and got {Math.round(total(into))}: <strong>{diff === 0 ? 'even' : diff > 0 ? `${diff} gained` : `${-diff} lost`}</strong>.</p>}
           </li>
         );
       })}

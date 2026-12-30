@@ -18,6 +18,9 @@ Data can also be exported and imported in the app under Settings.
 
 Every push to `main` is tested, built and published to the web page by `.github/workflows/pages.yml`.
 
+### Share links
+**Copy link** on the results page puts the whole draft in the web address: order, picks and trades. Nothing is uploaded. `src/data/share-link.js` holds the format, which must stay readable by later versions. Grades are worked out again with the reader's data. Links are about 300 characters for one round, 1,700 for seven, and 9,000 for a full fantasy draft.
+
 ### Automatic refresh
 `.github/workflows/refresh-data.yml` runs `npm run update-data` every day at 11:23 UTC. If anything changed, it checks the files, runs all tests, plays full drafts on the new data, opens the finished page in Chrome, then saves and publishes it. If any step fails, nothing is saved and the web page stays as it was.
 

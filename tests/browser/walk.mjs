@@ -31,4 +31,7 @@ export async function walkDraft(page, visit, mode) {
   await page.getByRole('heading', { name: 'Draft results' }).waitFor(); await visit(mode + '-results');
   for (const t of ['All teams', 'Every pick']) { await nav(t); await visit(mode + '-' + t.replace(' ', '')); }
   await page.getByRole('button', { name: /^Trades \(/ }).click(); await visit(mode + '-resTrades');
+  await page.evaluate(() => { navigator.clipboard.writeText = async (t) => { window.copied = t; }; });
+  await page.getByRole('button', { name: 'Copy link' }).click(); await page.waitForFunction(() => window.copied); await visit(mode + '-link');
+  await page.evaluate(() => { location.hash = new URL(window.copied).hash; }); await page.getByRole('heading', { name: 'Shared draft' }).waitFor(); await visit(mode + '-shared');
 }
