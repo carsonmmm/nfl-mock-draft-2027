@@ -1,3 +1,5 @@
+import { rankLine } from '../engine/trends.js';
+import { DataTable, RankLine, Spread } from './charts.jsx';
 import { useEffect, useRef } from 'preact/hooks';
 import { ageOn, currentBoards } from '../engine/board.js';
 import { careerTotals, statColumns } from '../engine/college-stats.js';
@@ -36,6 +38,13 @@ function Stats({ p }) {
   );
 }
 
+/** Three round numbers that hold every rank in the line, best first. */
+function rankTicks(line) {
+  const all = line.map((x) => x.rank), step = [2, 5, 10, 25, 50, 100].find((s) => Math.ceil(Math.max(...all) / s) - Math.floor(Math.min(...all) / s) <= 3) ?? 200;
+  const low = Math.floor(Math.min(...all) / step), high = Math.max(low + 1, Math.ceil(Math.max(...all) / step));
+  return Array.from({ length: high - low + 1 }, (_, i) => Math.max(1, (low + i) * step));
+}
+
 export function ProspectProfile({ p, app, onClose, onPrev, onNext, actions }) {
   const ref = useRef(null);
   const { sources } = app.data.prospects, boards = currentBoards(app.data.prospects);
@@ -47,7 +56,7 @@ export function ProspectProfile({ p, app, onClose, onPrev, onNext, actions }) {
     return () => { root.style.overflow = ''; };
   }, []);
   useEffect(() => { ref.current.scrollTop = 0; }, [p.id]);
-  const age = ageOn(p.birthDate, today);
+  const age = ageOn(p.birthDate, today), trend = rankLine(app.rankHistory, p, today);
   const tests = Object.entries(MEASUREMENTS).map(([k, spec]) => ({ k, ...spec, m: p.measurements[k] }));
   const show = ({ k, m, unit }) => (k === 'height' ? feet(m.value) : `${m.value}${unit ? ' ' + unit : ''}`);
 
@@ -101,10 +110,18 @@ export function ProspectProfile({ p, app, onClose, onPrev, onNext, actions }) {
         <section>
           <h3>Board ranks</h3>
           <p>{p.boardCount ? `Ranked by ${plural(p.boardCount, 'board')}, from ${p.high} to ${p.low}.` : 'Not ranked by any current board.'}</p>
+          {p.boardCount > 1 && <Spread line={p.rank} marks={boards.filter((b) => p.ranks[b.id]).map((b) => ({ id: b.id, name: b.name, value: p.ranks[b.id] }))} />}
           <dl class="lines">
             {boards.map((b) => <div key={b.id}><dt>{b.name} {b.date ? <small>{date(b.date)}</small> : b.after && <small>after {date(b.after)}</small>}</dt><dd>{p.ranks[b.id] ?? <span class="none">Not in its top {b.size}</span>}</dd></div>)}
           </dl>
         </section>
+
+        {trend.length > 0 && <section>
+          <h3>Consensus rank over time</h3>
+          {trend.length > 1 ? <><RankLine points={trend.map((x) => ({ label: date(x.date), short: date(x.date).replace(/, \d+$/, ''), value: x.rank, time: Date.parse(x.date) }))} ticks={rankTicks(trend)} valueName="Rank" name={`Consensus rank of ${p.name} over time`} />
+            <DataTable head={['Date', 'Rank']} rows={trend.map((x) => [date(x.date), x.rank])} /></>
+            : <p class="sub">Ranked {trend[0].rank} since {date(trend[0].date)}, when tracking began. A chart appears here once a board update moves this rank.</p>}
+        </section>}
 
         <section><h3>Pro comparison <small>Opinion</small></h3><p>{p.proComparison ? <>{p.proComparison.text} <small>(<Source id={p.proComparison.source} list={sources} />)</small></> : NONE}</p></section>
         <section><h3>Reported injuries</h3><p>{p.injuries ? <>{p.injuries.text} <small>(<Source id={p.injuries.source} list={sources} />)</small></> : NONE}</p></section>

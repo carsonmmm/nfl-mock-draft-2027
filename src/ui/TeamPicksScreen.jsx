@@ -1,5 +1,7 @@
-import { useState } from 'preact/hooks';
-import { PickDetails, TeamMark } from './parts.jsx';
+import { useMemo, useState } from 'preact/hooks';
+import { draftCapital, spotByWeek } from '../engine/trends.js';
+import { Columns, DataTable, RankLine } from './charts.jsx';
+import { PickDetails, Segmented, TeamMark } from './parts.jsx';
 import { plural } from './format.js';
 
 function PickList({ slots, teamById, empty, describe }) {
@@ -15,6 +17,34 @@ function PickList({ slots, teamById, empty, describe }) {
         </li>
       ))}
     </ul>
+  );
+}
+
+function DraftValue({ app, id, onChoose }) {
+  const { data, slots, teamById, charts } = app, [chartId, setChart] = useState('modern'), chart = charts.find((c) => c.id === chartId);
+  const list = useMemo(() => draftCapital(data.teams.teams, slots, chart), [data.teams, slots, chart]), items = list.map((t) => ({ id: t.team, short: t.team, name: teamById.get(t.team).name, value: t.value, note: plural(t.picks, 'pick') }));
+  return (
+    <section class="card">
+      <div class="chart-head"><div><h2>Draft value by team</h2><p class="sub">All {data.meta.draftYear} picks each team holds, added up. The {teamById.get(id).nickname} rank {list.findIndex((t) => t.team === id) + 1} of 32.</p></div>
+        <Segmented label="Value chart" value={chartId} onChange={setChart} options={charts.map((c) => [c.id, c.name])} /></div>
+      <Columns items={items} chosen={id} onChoose={onChoose} unit="points" name="Draft value by team. Choose a team to see its picks." />
+      <p class="sub">{chart.about}. Select a column to see that team.</p>
+      <DataTable head={['Team', 'Points', 'Picks']} rows={list.map((t) => [teamById.get(t.team).name, Math.round(t.value).toLocaleString('en-US'), t.picks])} />
+    </section>
+  );
+}
+
+function SpotByWeek({ app, id }) {
+  const { data, slots, teamById } = app, nick = teamById.get(id).nickname, weeks = useMemo(() => spotByWeek(data.teams.teams, data.schedule.games), [data.teams, data.schedule]);
+  const owner = slots.find((s) => s.round === 1 && s.kind === 'regular' && s.original === id)?.owner;
+  if (weeks.length < 2) return null;
+  const points = weeks.map((w) => ({ label: w.label, short: w.label.replace('Week ', 'W'), value: w.spots.get(id) }));
+  return (
+    <section class="card">
+      <div class="chart-head"><div><h2>First-round spot by week</h2><p class="sub">Where the {nick}’ own first-round pick would have landed if the season had ended after each week. Pick 1 is at the top.{owner && owner !== id && ` The ${teamById.get(owner).nickname} hold this pick now.`}</p></div></div>
+      <RankLine points={points} ticks={[1, 8, 16, 24, 32]} valueName="Pick" name={`First-round spot of the ${nick} by week`} />
+      <DataTable head={['After', 'Pick']} rows={points.map((p) => [p.label, p.value])} />
+    </section>
   );
 }
 
@@ -53,6 +83,8 @@ export function TeamPicksScreen({ app }) {
         {block(year, slots, (s) => (s.kind === 'regular' ? `No. ${s.overall}, ${from(s)}` : `No. ${s.overall}`))}
         {block(year + 1, nextYear, from)}
       </div>
+      <DraftValue app={app} id={id} onChoose={setId} />
+      <SpotByWeek app={app} id={id} />
     </div>
   );
 }

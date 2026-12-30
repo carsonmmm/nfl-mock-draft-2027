@@ -5,6 +5,7 @@ import picks from '../../data/picks.json';
 import prospects from '../../data/prospects.json';
 import players from '../../data/players.json';
 import tradeCharts from '../../data/trade-charts.json';
+import rankHistory from '../../data/rank-history.json';
 import meta from '../../data/meta.json';
 import { createStore } from '../data/storage.js';
 import { validateFile } from '../data/validate.js';
@@ -110,6 +111,6 @@ export function useAppState() {
     };
   }, [board, teamById, playerById, ratings, season, data.players]);
 
-  return { ctxFor, ratings, ratingEdits, setRatingEdits, fantasy: { ...FANTASY, ...fantasy }, setFantasy, fQueue, setFQueue, fRanks, setFRanks, data, imported, setImported, settings, setSettings, scenario, setScenario, teamById, current, order, slots, board, playerById, charts,
+  return { ctxFor, ratings, ratingEdits, setRatingEdits, fantasy: { ...FANTASY, ...fantasy }, setFantasy, fQueue, setFQueue, fRanks, setFRanks, data, imported, setImported, settings, setSettings, scenario, setScenario, teamById, current, order, slots, board, playerById, charts, rankHistory,
     options, setOptions, startPaused, setStartPaused, draft, setDraft, saved, real, setReal, queue, setQueue, ranks, setRanks, gmEdits, setGmEdits };
 }

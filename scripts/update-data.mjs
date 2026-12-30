@@ -6,8 +6,9 @@ import { parquetReadObjects } from 'hyparquet';
 import { contractsFrom, latestSnapshot, refreshContracts, refreshDepths, sameData } from '../src/data/roster-refresh.js';
 import { refreshPlayers } from '../src/data/player-stats.js';
 import { validateFile } from '../src/data/validate.js';
-import { recent } from '../src/engine/board.js';
+import { buildBoard, recent } from '../src/engine/board.js';
 import { buildNeeds } from './build-needs.mjs';
+import { addRanks } from '../src/engine/trends.js';
 import { applyCombine } from '../src/data/templates.js';
 
 const URL_COMBINE = 'https://github.com/nflverse/nflverse-data/releases/download/combine/combine.csv';
@@ -67,6 +68,7 @@ if (full) {
   if (aged.length) log.push(`Prospect boards more than a month old, which need new ranks: ${aged.map((b) => b.name).join(', ')}.`);
 }
 
+const history = read('rank-history.json'), ranks = addRanks(history, buildBoard(next['prospects.json'] ?? read('prospects.json')), today);
 const changed = Object.keys(next).filter((f) => !sameData(next[f], read(f)));
 const errors = changed.flatMap((f) => validateFile(f.replace('.json', ''), next[f], { teams: (next['teams.json'] ?? read('teams.json')).teams }).errors.map((e) => `${f}: ${e}`));
 if (errors.length) throw new Error(`The new data has errors, so nothing was changed. ${errors.slice(0, 5).join(' ')}`);
@@ -74,6 +76,7 @@ for (const f of changed) {
   writeFileSync(data(f), f === 'schedule.json' ? JSON.stringify(next[f], null, 1) + '\n' : JSON.stringify(next[f]).replace(/\{"id":"/g, '\n$&') + '\n');
   meta.files[f].lastUpdated = today;
 }
+if (ranks !== history) { writeFileSync(data('rank-history.json'), JSON.stringify(ranks) + '\n'); changed.push('rank-history.json'); }
 if (changed.length) { meta.dataAsOf = today; writeFileSync(data('meta.json'), JSON.stringify(meta, null, 1) + '\n'); }
 console.log(log.map((l) => '- ' + l).join('\n'));
 console.log(`\n${changed.length ? `Changed: ${changed.join(', ')}.` : 'Nothing changed.'}`);

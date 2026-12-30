@@ -49,6 +49,12 @@ Search looks for exact text first. Only when nobody matches does it show the nam
 - These settings were fitted on the last three weeks and playoffs of 2010 to 2025. Checked on 2020 to 2025, chances shown as 50% happened 52% of the time, 70% happened 74%, and 93% happened 93%.
 - Injuries, rested starters and betting lines are not included. Ties are not simulated.
 
+## Charts
+
+`src/engine/trends.js` works out the numbers and `src/ui/charts.jsx` draws them, without a chart library.
+- **Picks by team:** draft value of every team, and where a team's own first-round pick would have landed after each week.
+- **Prospect profile:** the rank on each board, and consensus rank over time. The daily refresh adds a day to `data/rank-history.json` only when a rank changed. Tracking began on December 30, 2026.
+
 ## Mock draft (Stage 3)
 
 `src/engine/draft.js` holds the draft state and `src/engine/ai.js` decides AI picks. `npm run simulate 200` runs 200 seven-round drafts and reports where the top 32 prospects went.
