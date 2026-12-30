@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { assetValue, capEffect, counterOffer, evaluate, picksOf, trade, tradeable } from '../engine/trades.js';
 import { balance } from '../engine/fantasy.js';
-import { matches } from '../engine/board.js';
+import { search } from '../engine/names.js';
 import { Segmented, TeamMark } from './parts.jsx';
 import { assetText } from './TradeLog.jsx';
 import { ordinal } from './format.js';
@@ -10,12 +10,15 @@ const same = (x) => (y) => x.type === y.type && x.id === y.id;
 const money = (m) => `${m < 0 ? '-' : ''}$${Math.abs(m).toFixed(1)}M`;
 const change = (m) => (Math.abs(m) < 0.05 ? 'no change' : m > 0 ? `${money(m)} more` : `${money(-m)} less`);
 
+/** Scrolls the list so the search box is at the top and the players found are below it. */
+const showResults = (box) => requestAnimationFrame(() => { const list = box.closest('.side-list'); list.scrollTop += box.getBoundingClientRect().top - list.getBoundingClientRect().top - 8; });
+
 function Side({ title, team, list, onToggle, draft, ctx, note }) {
   const [query, setQuery] = useState('');
   const fantasy = draft.mode === 'fantasy', picks = picksOf(draft, team.id), players = useMemo(() => tradeable(team.id, draft, ctx), [team.id, draft.trades, draft.config.chart, ctx]);
   const on = (a) => list.some(same(a)), value = (a) => Math.round(assetValue(a, draft, ctx));
   // Chosen players stay visible whatever the search says.
-  const shown = players.filter((p) => on({ type: 'player', id: p.id }) || !query || matches({ name: p.name, school: p.position }, query));
+  const { list: found, close } = search(players, query, (p) => [p.name, p.position]), hit = new Set(found), shown = players.filter((p) => on({ type: 'player', id: p.id }) || hit.has(p));
   return (
     <fieldset class="side" role="group" aria-label={title}>
       <legend><TeamMark team={team} />{title}{note && <small>{note}</small>}</legend>
@@ -27,7 +30,8 @@ function Side({ title, team, list, onToggle, draft, ctx, note }) {
           return <label key={s.id} class="asset"><input type="checkbox" checked={on(a)} onChange={() => onToggle(a)} /><span>{name}<small>{s.overall ? ` round ${s.round}` : ''}{s.original !== team.id && ` from ${s.original}`}</small></span><b>{value(a)}</b></label>;
         })}
         <h3>{fantasy ? 'Drafted players' : 'Players'}</h3>
-        <input type="search" aria-label={`Search ${team.nickname} players`} placeholder="Name or position" value={query} onInput={(e) => setQuery(e.currentTarget.value)} />
+        <input type="search" aria-label={`Search ${team.nickname} players`} placeholder="Name or position" value={query} onInput={(e) => { setQuery(e.currentTarget.value); showResults(e.currentTarget); }} />
+        {close && <p class="sub" role="status">No exact match, so these are the closest names.</p>}
         {shown.map((p) => {
           const a = { type: 'player', id: p.id };
           return <label key={p.id} class="asset"><input type="checkbox" checked={on(a)} onChange={() => onToggle(a)} /><span>{p.name}<small> {p.position}, rated {p.rating}{p.contract && `, $${p.contract.apy.toFixed(1)}M a year through ${p.contract.through}`}</small></span><b>{value(a)}</b></label>;

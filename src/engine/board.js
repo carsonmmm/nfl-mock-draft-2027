@@ -1,5 +1,4 @@
 // Turns the ranks from each public board into one consensus board.
-import { textMatch } from './names.js';
 
 export const POSITIONS = ['QB', 'RB', 'WR', 'TE', 'OT', 'OG', 'C', 'EDGE', 'DT', 'LB', 'CB', 'S', 'K', 'P', 'LS'];
 
@@ -60,4 +59,3 @@ export const compareBy = (key, dir) => (a, b) => {
   if (x == null || y == null) return (x == null) - (y == null) || (a.rank ?? 1e9) - (b.rank ?? 1e9);
   return dir * (typeof x === 'string' ? x.localeCompare(y) : x - y) || (a.rank ?? 1e9) - (b.rank ?? 1e9);
 };
-export const matches = (p, query) => textMatch(query, p.name, p.school);

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { ageOn, POSITIONS } from '../engine/board.js';
-import { textMatch } from '../engine/names.js';
+import { search } from '../engine/names.js';
 import { PRODUCTION } from '../engine/ratings.js';
 import { PlayerProfile } from './PlayerProfile.jsx';
 import { useRows } from './useRows.js';
@@ -38,10 +38,11 @@ export function PlayersScreen({ app }) {
   const [query, setQuery] = useState(''), [position, setPosition] = useState(''), [team, setTeam] = useState(''), [[key, dir], setSort] = useState(['rating', -1]);
   const [openId, setOpenId] = useState(null), [help, setHelp] = useState(false);
   const all = useMemo(() => data.players.players.map((p) => ({ p, rating: ratings.get(p.id).rating, name: p.name, position: POSITIONS.indexOf(p.position), team: teamById.get(p.team)?.nickname ?? p.team, age: ageOn(p.birthDate, data.meta.dataAsOf), exp: p.exp, cap: p.contract?.cap2026, apy: p.contract?.apy, through: p.contract?.through })), [data.players, ratings, teamById]);
-  const list = useMemo(() => all.filter((x) => (!position || x.p.position === position) && (!team || x.p.team === team) && textMatch(query, x.name, x.team)).sort((a, b) => {
+  const { list: found, close } = useMemo(() => search(all, query, (x) => [x.name, x.team]), [all, query]);
+  const list = useMemo(() => found.filter((x) => (!position || x.p.position === position) && (!team || x.p.team === team)).sort((a, b) => {
     const x = a[key], y = b[key];
     return x == null || y == null ? (x == null) - (y == null) : dir * (typeof x === 'string' ? x.localeCompare(y) : x - y) || b.rating - a.rating || a.name.localeCompare(b.name);
-  }), [all, query, position, team, key, dir]);
+  }), [found, position, team, key, dir]);
   const { ref, start, end } = useRows(list.length, ROW);
   const at = list.findIndex((x) => x.p.id === openId), edits = Object.keys(ratingEdits).length;
   const money = (m) => (m == null ? '–' : `$${m.toFixed(1)}M`);
@@ -54,7 +55,7 @@ export function PlayersScreen({ app }) {
         <label class="field">Position<select aria-label="Position" value={position} onChange={(e) => setPosition(e.currentTarget.value)}><option value="">All</option>{POSITIONS.map((p) => <option key={p}>{p}</option>)}</select></label>
         <label class="field">Team<select aria-label="Team" value={team} onChange={(e) => setTeam(e.currentTarget.value)}><option value="">All</option>{[...teamById.values()].sort((a, b) => a.name.localeCompare(b.name)).map((t) => <option key={t.id} value={t.id}>{t.name}</option>)}</select></label>
       </div>
-      <p class="count" role="status">{list.length.toLocaleString('en-US')} shown</p>
+      <p class="count" role="status">{list.length.toLocaleString('en-US')} shown.{close && list.length > 0 && ' No exact match, so these are the closest names.'}</p>
       <div role="table" aria-label="NFL players" aria-rowcount={list.length + 1} class="bb-table nfl">
         <div role="row" aria-rowindex={1} class="p-cols">{COLUMNS.map(([k, label, cls, first]) => (
           <span role="columnheader" key={k} class={cls} aria-sort={key === k ? (dir > 0 ? 'ascending' : 'descending') : undefined}><button onClick={() => setSort(key === k ? [k, -dir] : [k, first])}>{label}<i aria-hidden="true">{key === k ? (dir > 0 ? '▲' : '▼') : ''}</i></button></span>

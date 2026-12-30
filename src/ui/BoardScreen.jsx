@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'preact/hooks';
-import { compareBy, currentBoards, matches, POSITIONS } from '../engine/board.js';
+import { compareBy, currentBoards, POSITIONS } from '../engine/board.js';
+import { search } from '../engine/names.js';
 import { STATUSES } from '../data/measurements.js';
 import { ProspectProfile } from './ProspectProfile.jsx';
 import { useRows } from './useRows.js';
@@ -26,9 +27,10 @@ export function BoardScreen({ app }) {
   const [openId, setOpenId] = useState(null);
   const height = usePhone() ? 64 : 46;
 
-  const list = useMemo(() => board
-    .filter((p) => (status ? p.status === status : p.status !== 'returning') && (!position || p.position === position) && matches(p, query))
-    .sort(compareBy(key, dir)), [board, query, position, status, key, dir]);
+  const { list: found, close } = useMemo(() => search(board, query), [board, query]);
+  const list = useMemo(() => found
+    .filter((p) => (status ? p.status === status : p.status !== 'returning') && (!position || p.position === position))
+    .sort(compareBy(key, dir)), [found, position, status, key, dir]);
   const { ref, start, end } = useRows(list.length, height);
   const sortBy = (k, first) => setSort(key === k ? [k, -dir] : [k, first]);
   const live = board.filter((p) => p.rank).length;
@@ -52,7 +54,7 @@ export function BoardScreen({ app }) {
           <select aria-label="Sort by" value={key} onChange={(e) => { const c = COLUMNS.find(([k]) => k === e.currentTarget.value); setSort([c[0], c[3]]); }}>{COLUMNS.map(([k, l]) => <option key={k} value={k}>{l}</option>)}</select>
         </label>
       </div>
-      <p class="count" role="status">{list.length} shown</p>
+      <p class="count" role="status">{list.length} shown.{close && list.length > 0 && ' No exact match, so these are the closest names.'}</p>
 
       <div role="table" aria-label="Prospects" aria-rowcount={list.length + 1} class="bb-table" data-sort={key}>
         <div role="row" aria-rowindex={1} class="p-cols">

@@ -5,7 +5,8 @@ import { findOffers, incomingOffers, step, trade } from '../engine/trades.js';
 import { teamsNow } from '../engine/roster.js';
 import { TradeDialog } from './TradeDialog.jsx';
 import { assetText, TradeLog } from './TradeLog.jsx';
-import { compareBy, matches, POSITIONS } from '../engine/board.js';
+import { compareBy, POSITIONS } from '../engine/board.js';
+import { search } from '../engine/names.js';
 import { gradePick } from '../engine/grades.js';
 import { blocked, complete } from '../engine/fantasy.js';
 import { gradeFantasyPick } from '../engine/fantasy-grades.js';
@@ -241,10 +242,11 @@ function Players({ board, gone, ranks, queue, picked, mine, onOpen, onDraft, onQ
   const [[key, dir], setSort] = useState(['rank', 1]);
   const box = useRef(null);
   const myRank = useMemo(() => new Map(ranks.map((id, i) => [id, i + 1])), [ranks]);
+  const { list: found, close } = useMemo(() => search(board, query), [board, query]);
   const list = useMemo(() => {
     const sort = key === 'mine' ? (a, b) => dir * ((myRank.get(a.id) ?? 1e4) - (myRank.get(b.id) ?? 1e4)) || a.rank - b.rank : fantasy ? byColumn(key, dir) : compareBy(key, dir);
-    return board.filter((p) => p.rank && !gone.has(p.id) && (!position || p.position === position) && matches(p, query)).sort(sort);
-  }, [board, gone, query, position, key, dir, myRank]);
+    return found.filter((p) => p.rank && !gone.has(p.id) && (!position || p.position === position)).sort(sort);
+  }, [found, gone, position, key, dir, myRank]);
   const { ref, start, end } = useRows(list.length, ROW, box);
   // After my pick, show the best players again.
   useEffect(() => { if (myPicks) box.current.scrollTop = 0; }, [myPicks]);
@@ -254,7 +256,7 @@ function Players({ board, gone, ranks, queue, picked, mine, onOpen, onDraft, onQ
       <div class="dr-filters">
         <input type="search" aria-label="Search available players" placeholder={fantasy ? 'Search name or team' : 'Search name or school'} value={query} onInput={(e) => setQuery(e.currentTarget.value)} />
         <label class="field-row">Position <select aria-label="Position" value={position} onChange={(e) => setPosition(e.currentTarget.value)}><option value="">All</option>{POSITIONS.map((p) => <option key={p}>{p}</option>)}</select></label>
-        <p class="count" role="status">{list.length} available</p>
+        <p class="count" role="status">{list.length} available.{close && list.length > 0 && ' No exact match, so these are the closest names.'}</p>
       </div>
       <div class="dr-scroll" ref={box} role="table" aria-label="Available players" aria-rowcount={list.length + 1}>
         <div role="row" aria-rowindex={1} class={fantasy ? 'd-cols f' : 'd-cols'}>

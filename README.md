@@ -18,6 +18,9 @@ Data can also be exported and imported in the app under Settings.
 
 Every push to `main` is tested, built and published to the web page by `.github/workflows/pages.yml`.
 
+### Search
+Search looks for exact text first. Only when nobody matches does it show the names with the fewest typos: up to one in words of 4 to 6 letters and two in longer words. See `search` in `src/engine/names.js`.
+
 ### Share links
 **Copy link** on the results page puts the whole draft in the web address: order, picks and trades. Nothing is uploaded. `src/data/share-link.js` holds the format, which must stay readable by later versions. Grades are worked out again with the reader's data. Links are about 300 characters for one round, 1,700 for seven, and 9,000 for a full fantasy draft.
 

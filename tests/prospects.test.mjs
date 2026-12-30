@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { buildBoard, projectedRound, ageOn, compareBy, matches } from '../src/engine/board.js';
+import { buildBoard, projectedRound, ageOn, compareBy } from '../src/engine/board.js';
+import { textMatch } from '../src/engine/names.js';
 import { careerTotals, statColumns } from '../src/engine/college-stats.js';
 import { applyProspectCsv, applyCombine } from '../src/data/templates.js';
 import { validateFile } from '../src/data/validate.js';
@@ -42,8 +43,8 @@ test('sorting puts missing values last in both directions', () => {
 });
 test('search ignores case, accents and punctuation, and covers school', () => {
   const p = make('p', 'QB', { A: 1 }, { name: "Trey'Dez Gréen Jr.", school: 'Texas A&M' });
-  for (const q of ['treydez', 'GREEN', "trey'dez green", 'texas a&m', 'green texas', '']) assert.ok(matches(p, q), q);
-  assert.ok(!matches(p, 'smith'));
+  for (const q of ['treydez', 'GREEN', "trey'dez green", 'texas a&m', 'green texas', '']) assert.ok(textMatch(q, p.name, p.school), q);
+  assert.ok(!textMatch('smith', p.name, p.school));
 });
 
 const head = 'name,school,status,statusDate,birthDate,height,weight,arm,hand,wingspan,forty,tenSplit,vertical,broad,threeCone,shuttle,bench,measuredAt,proComparison,strengths,weaknesses,summary,injuries,source\n';
