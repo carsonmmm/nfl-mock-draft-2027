@@ -3,7 +3,7 @@
 name: Refresh data
 on:
   schedule:
-    - cron: '23 11 * * *' # after the daily nflverse updates
+    - cron: '23 11 * * *' # after the daily nflverse updates, which finish by about 10:30
   workflow_dispatch:
   push:
     branches: [main]
