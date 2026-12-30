@@ -107,6 +107,7 @@ test('a saved draft keeps only what it needs', () => assert.ok(JSON.stringify(st
 
 test('200 seven-round drafts are complete, legal and believable', () => {
   const bad = [];
+  let slid = 0;
   for (let seed = 1; seed <= 200; seed++) {
     const d = advance(start({ teams: [] }, seed), ctx), got = {};
     assert.equal(d.picks.length, d.slots.length);
@@ -118,11 +119,12 @@ test('200 seven-round drafts are complete, legal and believable', () => {
       (got[s.owner] ??= []).push(p.position);
       if (s.overall <= 20 && p.rank > 60) bad.push(`${p.name} (${p.rank}) at ${s.overall}`);
       if (p.position === 'QB' && s.round <= 3 && settledQB(team)) bad.push(`${team.id} drafted a QB at ${s.overall}`);
-      if (['K', 'P', 'LS'].includes(p.position) && s.round < 5) bad.push(`${p.position} at ${s.overall}`);
+      if (['K', 'P', 'LS'].includes(p.position) && s.round < 4) bad.push(`${p.position} at ${s.overall}`);
     });
     const at = new Map(d.picks.map((x, i) => [x.prospect, i + 1]));
-    for (const p of board.slice(0, 5)) if ((at.get(p.id) ?? 999) > 20) bad.push(`${p.name} (${p.rank}) fell to ${at.get(p.id)}`);
+    for (const p of board.slice(0, 5)) { const n = at.get(p.id) ?? 999; slid += n > 20; if (n > 40) bad.push(`${p.name} (${p.rank}) fell to ${n}`); }
     for (const [t, list] of Object.entries(got)) for (const q of ['QB', 'K', 'P', 'LS']) if (list.filter((x) => x === q).length > 1) bad.push(`${t} drafted two ${q}`);
   }
   assert.deepEqual(bad.slice(0, 10), []);
+  assert.ok(slid <= 10, `a top-five prospect fell past pick 20 ${slid} times in 1,000`);
 });

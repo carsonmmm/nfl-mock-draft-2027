@@ -1,7 +1,8 @@
 // A finished draft packed into a web link. The order, picks and trades are all in the link, so it keeps working when
 // the data changes. Players are stored as short codes made from their ids. Changing anything here breaks old links:
-// raise VERSION and keep reading the old one.
-const VERSION = 1;
+// raise VERSION and keep reading the old ones. Version 2 (Dec 30, 2026) stores who owned each pick before the draft's
+// trades, not after, and uses fewer bits for picks and counts.
+const VERSION = 2;
 const TEAMS = ['ARI', 'ATL', 'BAL', 'BUF', 'CAR', 'CHI', 'CIN', 'CLE', 'DAL', 'DEN', 'DET', 'GB', 'HOU', 'IND', 'JAX', 'KC', 'LAC', 'LAR', 'LV', 'MIA', 'MIN', 'NE', 'NO', 'NYG', 'NYJ', 'PHI', 'PIT', 'SEA', 'SF', 'TB', 'TEN', 'WAS'];
 const CHARS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
 const CHARTS = ['modern', 'traditional'];
@@ -35,11 +36,19 @@ function reader(text) {
     return n;
   };
 }
+/** Bits for a pick's place in the draft. A fantasy draft can have more than 512 picks. */
+const spotBits = (version, fantasy) => (version > 1 && !fantasy ? 9 : 11);
+/** Owners after the trades, or before them when `back` is set. */
+function moveOwners(owners, trades, back) {
+  for (const t of back ? [...trades].reverse() : trades) for (const [side, from, to] of [[t.gives, t.a, t.b], [t.gets, t.b, t.a]]) for (const x of side) if (x.type === 'pick' && owners.has(x.id)) owners.set(x.id, back ? from : to);
+  return owners;
+}
 const byCode = (ids, bits) => { const m = new Map(); for (const id of ids) { const c = playerCode(id, bits); m.set(c, m.has(c) ? null : id); } return m; };
 
 export function draftLink(d, ctx, day, page) {
   if (d.picks.length !== d.slots.length) throw new Error('Only a finished draft can be shared.');
-  const fantasy = d.mode === 'fantasy', w = writer(), team = (t) => w.put(TEAMS.indexOf(t), 5), slotAt = new Map(d.slots.map((s, i) => [s.id, i]));
+  const fantasy = d.mode === 'fantasy', w = writer(), team = (t) => w.put(TEAMS.indexOf(t), 5), slotAt = new Map(d.slots.map((s, i) => [s.id, i])), spot = spotBits(VERSION, fantasy);
+  const before = moveOwners(new Map(d.slots.map((s) => [s.id, s.owner])), d.trades, true);
   const pickBits = fantasy ? PLAYER : PROSPECT, picks = byCode(ctx.board.map((p) => p.id), pickBits), people = byCode(ctx.playerById.keys(), PLAYER);
   const person = (id, map, bits) => { const c = playerCode(id, bits); if (map.get(c) !== id) throw new Error('This draft cannot be made into a link.'); w.put(c, bits); };
   w.put(VERSION, 6);
@@ -50,19 +59,19 @@ export function draftLink(d, ctx, day, page) {
   if (fantasy) d.slots.slice(0, 32).forEach((s) => team(s.original)); // snake order, and trades move the owners
   else {
     for (let r = 1; r <= d.config.rounds; r++) w.put(d.slots.filter((s) => s.round === r).length, 7);
-    for (const s of d.slots) { team(s.original); w.put(s.owner === s.original ? 0 : 1, 1); if (s.owner !== s.original) team(s.owner); }
+    for (const s of d.slots) { const owner = before.get(s.id); team(s.original); w.put(owner === s.original ? 0 : 1, 1); if (owner !== s.original) team(owner); }
   }
   for (const p of d.picks) person(p.prospect, picks, pickBits);
   w.put(d.trades.length, 10);
   for (const t of d.trades) {
-    w.put(t.at, 11); team(t.a); team(t.b); w.put(t.target && d.picks[t.at]?.prospect === t.target ? 1 : 0, 1);
+    w.put(t.at, spot); team(t.a); team(t.b); w.put(t.target && d.picks[t.at]?.prospect === t.target ? 1 : 0, 1);
     for (const side of [t.gives, t.gets]) {
-      w.put(side.length, 5);
+      if (side.length < 7) w.put(side.length, 3); else { w.put(7, 3); w.put(side.length, 6); }
       for (const a of side) {
-        if (a.type === 'player') { w.put(PERSON, 2); person(a.id, people, PLAYER); continue; }
-        if (slotAt.has(a.id)) { w.put(SLOT, 2); w.put(slotAt.get(a.id), 11); continue; }
+        if (a.type === 'player') { w.put(1, 1); w.put(0, 1); person(a.id, people, PLAYER); continue; }
+        if (slotAt.has(a.id)) { w.put(0, 1); w.put(slotAt.get(a.id), spot); continue; }
         const s = d.later.find((x) => x.id === a.id);
-        w.put(LATER, 2); w.put(s.round, 3); w.put(s.overall ?? 0, 9); w.put(s.season ? s.season - 2026 : 0, 4); team(s.original); team(s.owner);
+        w.put(3, 2); w.put(s.round, 3); w.put(s.overall ?? 0, 9); w.put(s.season ? s.season - 2026 : 0, 4); team(s.original); team(s.owner);
       }
     }
   }
@@ -78,7 +87,8 @@ export function readLink(text, ctxFor) {
   const body = text.slice(0, -5);
   if (!body || checksum(body) !== text.slice(-5)) throw new Error(BROKEN);
   const get = reader(body), flag = () => get(1) === 1, team = () => TEAMS[get(5)];
-  if (get(6) !== VERSION) throw new Error('This link was made with a newer version. Reload the page and try again.');
+  const version = get(6);
+  if (version < 1 || version > VERSION) throw new Error('This link was made with a newer version. Reload the page and try again.');
   const fantasy = flag(), cap = flag(), prospects = flag(), chart = CHARTS[get(2)] ?? CHARTS[0], rounds = get(6), made = new Date(EPOCH + get(14) * 864e5).toISOString().slice(0, 10);
   const config = { teams: TEAMS.filter(flag), rounds, trades: 'normal', ...(fantasy ? { cap, prospects } : { chart }) }, slots = [], later = new Map(), id = (n) => (fantasy ? 'f' : 'p') + n;
   if (!config.teams.length) throw new Error(BROKEN);
@@ -94,24 +104,25 @@ export function readLink(text, ctxFor) {
   let lost = 0;
   const person = (map, size) => { const x = map.get(get(size)); if (!x) lost++; return x; };
   for (const s of slots) draft.picks.push({ slot: s.id, prospect: person(picks, bits) });
+  const spot = spotBits(version, fantasy), kind = () => (version === 1 ? get(2) : !flag() ? SLOT : flag() ? LATER : PERSON), count = () => { const n = get(version === 1 ? 5 : 3); return version > 1 && n === 7 ? get(6) : n; };
   const asset = () => {
-    const type = get(2);
+    const type = kind();
     if (type === PERSON) return { type: 'player', id: person(people, PLAYER) };
-    if (type === SLOT) return { type: 'pick', id: slots[get(11)]?.id };
+    if (type === SLOT) return { type: 'pick', id: slots[get(spot)]?.id };
     const round = get(3), overall = get(9) || null, year = get(4), original = team(), owner = team(), key = `l${year}-${round}-${overall ?? ''}-${original}`;
     later.set(key, { id: key, ...(year && { season: 2026 + year }), round, overall, original, owner });
     return { type: 'pick', id: key };
   };
   for (let n = get(10); n > 0; n--) {
-    const at = get(11), a = team(), b = team(), aimed = flag();
-    const [gives, gets] = [0, 1].map(() => Array.from({ length: get(5) }, asset));
+    const at = get(spot), a = team(), b = team(), aimed = flag();
+    const [gives, gets] = [0, 1].map(() => Array.from({ length: count() }, asset));
     draft.trades.push({ at, a, b, gives, gets, target: aimed ? draft.picks[at]?.prospect ?? null : null });
   }
   if (lost) throw new Error(`This draft includes ${lost} ${lost === 1 ? 'player' : 'players'} no longer in the data, so it cannot be shown.`);
   draft.later = [...later.values()];
-  if (fantasy) {
-    const at = new Map(slots.map((s) => [s.id, s]));
-    for (const t of draft.trades) for (const [side, to] of [[t.gives, t.b], [t.gets, t.a]]) for (const x of side) if (x.type === 'pick') at.get(x.id).owner = to;
+  if (fantasy || version > 1) {
+    const owners = moveOwners(new Map(slots.map((s) => [s.id, s.owner])), draft.trades);
+    for (const s of slots) s.owner = owners.get(s.id);
   }
   return { draft, made };
 }

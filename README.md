@@ -61,12 +61,25 @@ Search looks for exact text first. Only when nobody matches does it show the nam
 
 ### How AI teams pick
 Each available prospect gets a score. The highest score is picked.
-- Consensus rank, shifted a little by the team's own opinion, which stays fixed for the whole draft
+- Consensus rank, shifted by how the whole league sees the player and by the team's own opinion. Both stay fixed for the whole draft. The top prospects move least
 - Current need, which drops after the team drafts that position. Needs come from the dated lists in `data/sources/needs.json` (65%) and the current roster (35%): starter ratings, ending contracts and age. Lists more than a month old are ignored. `npm run update-data` recalculates them, and the team panel shows the reason for each
 - Positional value, scaled by the GM's preference for premium positions
 - Quarterbacks gain value for teams that need one and lose it for teams that do not. A team with a settled young quarterback will not draft one in rounds 1 to 5
 - Athletic test results, scaled by the GM's preference for traits, once results exist
-- No team reaches past about 1.35 times the pick number plus 12 spots, or takes a kicker, punter or long snapper before round 5
+- No team reaches past 1.6 times the pick number plus 20 spots
+- Kickers, punters and long snappers are picked separately, because boards rarely rank them. Each pick from round 4 on has a small chance of being one, about five a draft. They are graded as neutral value
+
+The sizes were fitted so that players land as far from their consensus rank as they do in real drafts, and `tests/realism.test.mjs` checks this. Sources: [Over The Cap's study of the 2015 to 2018 drafts](https://overthecap.com/looking-at-past-results-of-the-consensus-draft-board), plus a consensus board and the results of the 2026 draft. Trade and specialist rates come from nflverse. Share of drafted players taken within 25 spots of their rank:
+
+| Consensus rank | Simulator | 2015 to 2018 |
+|---|---|---|
+| 1 to 10 | 100% | 95% |
+| 21 to 32 | 86% | 85% |
+| 48 to 63 | 70% | 68% |
+| 96 to 111 | 44% | 42% |
+| 160 to 175 | 31% | 26% |
+
+Top prospects are kept slightly steadier than in real drafts on purpose.
 
 ## Trades (Stage 4)
 

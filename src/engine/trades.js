@@ -6,7 +6,8 @@ import * as F from './fantasy.js';
 import { STARTERS, teamsNow } from './roster.js';
 
 export const FREQUENCY = { few: 'Few', normal: 'Normal', many: 'Many' };
-const AI_RATE = { few: 0.05, normal: 0.12, many: 0.24 }, OFFER_RATE = { few: 0.12, normal: 0.3, many: 0.6 };
+// Normal gives about 34 trades a draft, 6 of them in round 1, like the real drafts of 2017 to 2025.
+const AI_RATE = { few: 0.1, normal: 0.24, many: 0.4 }, OFFER_RATE = { few: 0.12, normal: 0.3, many: 0.6 };
 const ROUND_NAME = ['first', 'second', 'third', 'fourth', 'fifth', 'sixth', 'seventh'];
 const sum = (list, f) => list.reduce((s, x) => s + f(x), 0);
 const same = (x) => (y) => x.type === y.type && x.id === y.id;
@@ -219,7 +220,7 @@ export const incomingOffers = (d, ctx) => (d.mode === 'fantasy' ? F.incomingOffe
 /** A trade between two AI teams for the pick on the clock, or null. */
 function aiTrade(d, ctx) {
   const slot = onClock(d), rate = AI_RATE[d.config.trades];
-  if (!rate || d.trades.some((t) => t.at === d.picks.length) || hash(d.seed, 'ai-trade', slot.id) > rate * (slot.round === 1 ? 1.6 : 1.2)) return null;
+  if (!rate || d.trades.some((t) => t.at === d.picks.length) || hash(d.seed, 'ai-trade', slot.id) > rate * (slot.round === 1 ? 1.4 : 1.2)) return null;
   const order = buyers(d, slot).map((t) => [hash(d.seed, 'buyer', slot.id, t), t]).sort((x, y) => x[0] - y[0]).slice(0, 12);
   for (const [, t] of order) { const o = moveUp(d, t, slot, ctx); if (o && evaluate(d, o, slot.owner, ctx).ok) return o; }
   return null;

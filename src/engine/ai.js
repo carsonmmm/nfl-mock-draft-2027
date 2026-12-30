@@ -55,6 +55,31 @@ const indexed = (board) => { if (!indexes.has(board)) indexes.set(board, new Map
 const takenBy = (d, team, byId) => d.picks.flatMap((x, i) => (d.slots[i].owner === team ? [{ position: byId.get(x.prospect).position, round: d.slots[i].round }] : []));
 export const needsFor = (d, team, board) => needsNow(team, takenBy(d, team.id, indexed(board)));
 
+// How far the league as a whole differs from the public boards on each player. The sizes are fitted to real drafts; see README.
+const LEAGUE = { spread: 0.48, fallChance: 0.1, fall: 1.2 }, OWN_VIEW = 0.35, MOMENT = 0.5;
+const views = new WeakMap();
+/** Each prospect's place on the league's own board, which stays the same for a whole draft. */
+function leagueView(board, seed) {
+  const last = views.get(board);
+  if (last?.seed === seed) return last.view;
+  const view = new Map();
+  for (const { id, rank } of board) if (rank) {
+    const drop = hash(seed, 'fall', id) < LEAGUE.fallChance * (1 - Math.exp(-rank / 15)) ? LEAGUE.fall * hash(seed, 'how far', id) : 0;
+    view.set(id, rank * Math.exp(LEAGUE.spread * (1 - Math.exp(-(rank + 5) / 8)) * noise(seed, 'league', id) + drop)); // top prospects move least
+  }
+  views.set(board, { seed, view });
+  return view;
+}
+
+// Chance that a pick in each round goes to a kicker, punter or long snapper, and how those split, from the drafts of 2017 to 2026.
+const SPECIAL_RATE = { 4: 0.016, 5: 0.025, 6: 0.033, 7: 0.043 }, SPECIAL_SPLIT = [['K', 0.44], ['P', 0.86], ['LS', 1]];
+function specialist(d, slot, team, needs, open) {
+  const pick = hash(d.seed, 'which specialist', slot.id), pos = SPECIAL_SPLIT.find(([, upTo]) => pick < upTo)[0];
+  if (hash(d.seed, 'specialist', slot.id) >= (SPECIAL_RATE[slot.round] ?? 0) * (needs[pos] >= 3 ? 1.7 : 0.65)) return null;
+  const view = (p) => p.rank * Math.exp(OWN_VIEW * noise(d.seed, team.id, p.id));
+  return open.filter((p) => p.position === pos).sort((a, b) => view(a) - view(b))[0] ?? null;
+}
+
 /** The prospect the team on the clock would take. */
 export function choose(d, ctx) {
   if (d.mode === 'fantasy') return chooseFantasy(d, ctx);
@@ -64,24 +89,26 @@ export function choose(d, ctx) {
   const taken = takenBy(d, team.id, byId);
   const needs = needsNow(team, taken), settled = settledQB(team), traits = athletic(board);
   const has = (pos) => taken.some((t) => t.position === pos);
-  const limit = n * 1.35 + 12; // the furthest reach any team will make
+  const limit = n * 1.6 + 20, league = leagueView(board, d.seed); // the limit is the furthest reach any team will make
+  if (slot.round >= 4 && !isMine(d, slot)) {
+    const p = specialist(d, slot, team, needs, board.filter((x) => x.rank && SPECIALISTS.has(x.position) && !gone.has(x.id) && !has(x.position)));
+    if (p) return p;
+  }
 
   let best = null, bestScore = -Infinity, fallback = null;
   for (const p of board) {
-    if (!p.rank || gone.has(p.id)) continue;
+    if (!p.rank || gone.has(p.id) || SPECIALISTS.has(p.position)) continue;
     fallback ??= p;
     if (p.rank > limit && best) break;
-    const special = SPECIALISTS.has(p.position), qb = p.position === 'QB';
-    if ((special || qb) && has(p.position)) continue;
-    if (special && slot.round < 5) continue;
+    const qb = p.position === 'QB';
+    if (qb && has('QB')) continue;
     if (qb && settled && slot.round <= 5) continue;
-    const opinion = p.rank * Math.exp(0.17 * noise(d.seed, team.id, p.id)) + 4;
+    const opinion = league.get(p.id) * Math.exp(OWN_VIEW * noise(d.seed, team.id, p.id)) + 4;
     let score = -10 * Math.log(opinion) + (needs[p.position] - 4) * 0.55 * (1.5 - g.bpa / 10);
-    if (special) score -= 4;
-    else score += POSITION_VALUE[p.position] * (0.4 + g.premium / 10);
+    score += POSITION_VALUE[p.position] * (0.4 + g.premium / 10);
     if (qb) score += needs.QB >= 6 ? g.qbReach * 0.5 : needs.QB < 4 ? -8 : -2;
     if (traits.has(p.id)) score += (g.traits - 5) * 0.4 * (traits.get(p.id) - 0.5) * 2;
-    score += 0.9 * noise(d.seed, n, p.id);
+    score += MOMENT * noise(d.seed, n, p.id);
     if (score > bestScore) { best = p; bestScore = score; }
   }
   return best ?? fallback;

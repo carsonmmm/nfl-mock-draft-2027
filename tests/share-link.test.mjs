@@ -6,6 +6,7 @@ import { results } from '../src/engine/grades.js';
 import { fantasyResults } from '../src/engine/fantasy-grades.js';
 import { advance } from '../src/engine/ai.js';
 import { complete } from '../src/engine/fantasy.js';
+import { load } from './helpers.mjs';
 import { ctx, start } from './trades-setup.mjs';
 import * as F from './fantasy-setup.mjs';
 
@@ -45,9 +46,16 @@ test('a fantasy draft comes back with the same results', () => {
   }
 });
 
-test('links are short enough to send', () => {
+test('links made before version 2 still open', () => {
+  const old = load('tests/fixtures/link-v1.json'), { draft, made } = readLink(old.code, () => ctx);
+  assert.equal(made, DAY); assert.equal(draft.trades.length, old.trades); assert.equal(asCsv(draft, ctx), old.csv);
+  assert.equal(asCsv(readLink(code(draft), () => ctx).draft, ctx), old.csv); assert.ok(code(draft).length < old.code.length);
+});
+
+test('links fit in one chat message of 2,000 characters, even with many trades', () => {
   const size = (d, c) => draftLink(d, c, DAY, 'https://carsonmmm.github.io/nfl-mock-draft-2027/').length;
-  assert.ok(size(real({ rounds: 1 }), ctx) < 500, String(size(real({ rounds: 1 }), ctx))); assert.ok(size(real({}), ctx) < 2000, String(size(real({}), ctx)));
+  assert.ok(size(real({ rounds: 1 }), ctx) < 500, String(size(real({ rounds: 1 }), ctx))); 
+  for (let seed = 1; seed <= 12; seed++) { const n = size(real({}, seed), ctx); assert.ok(n < 2000, String(n)); }
 });
 
 test('the link starts at the page and text after it does no harm', () => {

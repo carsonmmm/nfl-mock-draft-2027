@@ -33,7 +33,7 @@ export function gradePick(d, i, ctx) {
   const byId = indexed(ctx.board), slot = d.slots[i], p = byId.get(d.picks[i].prospect), rank = p.rank ?? ctx.board.length;
   const team = teamsAt(d, i, ctx).get(slot.owner), earlier = picksBy(d, slot.owner, byId, i), needs = needsNow(team, taken(earlier));
   const gone = new Set(d.picks.slice(0, i + 1).map((x) => x.prospect)), left = ctx.board.filter((x) => x.rank && !gone.has(x.id));
-  const need = needs[p.position], parts = { value: valueScore(rank, slot.overall, left.filter((x) => x.rank < rank).length), needs: needScore(need), position: positionScore(p.position, slot.round) };
+  const need = needs[p.position], special = SPECIAL.includes(p.position), parts = { value: special ? 75 : valueScore(rank, slot.overall, left.filter((x) => x.rank < rank).length), needs: needScore(need), position: positionScore(p.position, slot.round) };
   // Only one quarterback plays, so a second one drafted has little use however good the value.
   const spare = p.position === 'QB' && earlier.some((x) => x.p.position === 'QB');
   if (spare) { parts.value = Math.min(parts.value, 75); parts.needs = Math.min(parts.needs, 42); parts.position = 50; }
@@ -45,7 +45,7 @@ function explain({ p, rank, slot, team, needs, earlier, left, season }) {
   const n = slot.overall, gap = n - rank, pos = FULL[p.position], name = team.nickname, near = Math.max(4, rank * 0.15);
   const where = `${p.name} is ranked ${ordinal(rank)} and went ${ordinal(n)}`;
   const best = left.length > 0 && rank < left[0].rank;
-  const value = gap > near ? `${where}, ${count(gap, 'spot')} later than the consensus${best ? ' and the highest-ranked player left' : ''}.`
+  const value = SPECIAL.includes(p.position) ? `${p.name} went ${ordinal(n)}. Boards rank few kickers, punters and long snappers, so value is graded as neutral.` : gap > near ? `${where}, ${count(gap, 'spot')} later than the consensus${best ? ' and the highest-ranked player left' : ''}.`
     : gap < -near ? `${where}, ${count(-gap, 'spot')} earlier than the consensus.`
       : best ? `${where}, the highest-ranked player left on the board.` : `${where}, close to where the consensus has the ${p.school} ${pos}.`;
 
@@ -62,7 +62,8 @@ function explain({ p, rank, slot, team, needs, earlier, left, season }) {
 
   const better = left.find((x) => x.position === top && x.rank <= n + 10);
   let fit = null;
-  if (gap < -near && left[0] && left[0].rank < rank - 3) fit = `${left[0].name} (${left[0].position}, ranked ${ordinal(left[0].rank)}) was still available.`;
+  if (SPECIAL.includes(p.position)) fit = p.positionRank ? `${p.name} is the ${ordinal(p.positionRank)}-ranked ${pos} in this class.` : null;
+  else if (gap < -near && left[0] && left[0].rank < rank - 3) fit = `${left[0].name} (${left[0].position}, ranked ${ordinal(left[0].rank)}) was still available.`;
   else if (needs[p.position] < 4 && better) fit = `${better.name}, ranked ${ordinal(better.rank)}, was there at ${FULL[top]}.`;
   else if (p.report?.strengths?.length) fit = `A listed strength: ${p.report.strengths[0][0].toLowerCase() + p.report.strengths[0].slice(1)}.`;
   else if (p.positionRank && p.positionRank <= 12) fit = `${p.name} is the ${ordinal(p.positionRank)}-ranked ${pos} in this class${p.boardCount > 1 ? `, with board ranks from ${p.high} to ${p.low}` : ''}.`;
@@ -116,7 +117,7 @@ export function results(d, ctx) {
   const ranked = teams.filter((t) => t.score != null).sort((a, b) => b.score - a.score);
   ranked.forEach((t) => { t.place = ranked.findIndex((x) => x.score === t.score) + 1; });
   const diff = (x) => pickValue(x.p.rank ?? 256, chart) - worth(x);
-  const moved = graded.map((x) => ({ ...x, diff: diff(x) })).filter((x) => Math.abs(x.s.overall - x.p.rank) >= 5);
+  const moved = graded.map((x) => ({ ...x, diff: diff(x) })).filter((x) => Math.abs(x.s.overall - x.p.rank) >= 5 && !SPECIAL.includes(x.p.position));
   return {
     graded, teams, ranked,
     steals: moved.filter((x) => x.diff > 0).sort((a, b) => b.diff - a.diff).slice(0, 8),
