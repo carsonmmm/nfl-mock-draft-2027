@@ -2,10 +2,10 @@
  "schemaVersion": 1,
  "season": 2026,
  "draftYear": 2027,
- "dataAsOf": "2026-12-31",
+ "dataAsOf": "2027-01-01",
  "files": {
   "teams.json": {
-   "lastUpdated": "2026-12-31",
+   "lastUpdated": "2027-01-01",
    "sources": [
     {
      "name": "nflverse team colors",
@@ -27,7 +27,7 @@
    "note": "Needs combine two lists from the last week of December 2026 with current rosters: starter ratings, ending contracts and age. GM values come from 2017-2026 drafts and trades."
   },
   "schedule.json": {
-   "lastUpdated": "2026-12-30",
+   "lastUpdated": "2027-01-01",
    "sources": [
     {
      "name": "nflverse schedules",
@@ -101,7 +101,7 @@
    "note": "Only boards updated in the last month count. Stats run through late December 2026. Combine results are added by npm run update-data once published."
   },
   "players.json": {
-   "lastUpdated": "2026-12-31",
+   "lastUpdated": "2027-01-01",
    "sources": [
     {
      "name": "nflverse rosters, stats, snap counts and injuries",

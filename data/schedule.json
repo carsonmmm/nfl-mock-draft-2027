@@ -3,7 +3,7 @@
  "season": 2026,
  "source": "nflverse nfldata games.csv",
  "sourceUrl": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
- "lastUpdated": "2026-12-30",
+ "lastUpdated": "2027-01-01",
  "games": [
   {
    "id": "2026_01_NE_SEA",
@@ -2653,8 +2653,8 @@
    "time": "20:15",
    "away": "BAL",
    "home": "CIN",
-   "awayScore": null,
-   "homeScore": null
+   "awayScore": 30,
+   "homeScore": 37
   },
   {
    "id": "2026_17_WAS_JAX",
