@@ -2,10 +2,10 @@
  "schemaVersion": 1,
  "season": 2026,
  "draftYear": 2027,
- "dataAsOf": "2027-01-01",
+ "dataAsOf": "2027-01-02",
  "files": {
   "teams.json": {
-   "lastUpdated": "2027-01-01",
+   "lastUpdated": "2027-01-02",
    "sources": [
     {
      "name": "nflverse team colors",
@@ -101,7 +101,7 @@
    "note": "Only boards updated in the last month count. Stats run through late December 2026. Combine results are added by npm run update-data once published."
   },
   "players.json": {
-   "lastUpdated": "2027-01-01",
+   "lastUpdated": "2027-01-02",
    "sources": [
     {
      "name": "nflverse rosters, stats, snap counts and injuries",
